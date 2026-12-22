@@ -1,101 +1,115 @@
 {
-  "updated": "2026-12-19T15:29:56.805Z",
+  "updated": "2026-12-22T17:25:44.120Z",
   "stateAverage": {
-    "regular": 2.9353,
-    "midgrade": 3.3804,
-    "premium": 3.714,
-    "diesel": 4.486
+    "regular": 2.9024,
+    "midgrade": 3.3607,
+    "premium": 3.7249,
+    "diesel": 4.4427
   },
   "source": {
     "aaa": "gasprices.aaa.com (TX state avg, today)",
     "eia": null,
     "gasbuddy": null,
-    "apify": "apify.com/actors/johnvc~fuelprices (daily, 34/50 cities, 125 ZIPs)"
+    "apify": "apify.com/actors/johnvc~fuelprices (daily, 29/50 cities, 125 ZIPs)"
   },
   "note": "Per-chain prices are ESTIMATES derived from the Texas state average plus fixed per-chain offsets (see CHAIN_OFFSETS in fetch-prices.js). Set GASBUDDY_API_KEY to replace estimates with live per-station data.",
   "chains": [
     {
       "chain": "Murphy USA",
       "priceMode": "estimated",
-      "regular": 2.815,
-      "midgrade": 3.26,
-      "premium": 3.594,
-      "diesel": 4.386
+      "regular": 2.782,
+      "midgrade": 3.241,
+      "premium": 3.605,
+      "diesel": 4.343
     },
     {
       "chain": "Buc-ee's",
       "priceMode": "estimated",
-      "regular": 2.855,
-      "midgrade": 3.3,
-      "premium": 3.634,
-      "diesel": 4.416
+      "regular": 2.822,
+      "midgrade": 3.281,
+      "premium": 3.645,
+      "diesel": 4.373
     },
     {
       "chain": "HEB Gas",
       "priceMode": "estimated",
-      "regular": 2.885,
-      "midgrade": 3.33,
-      "premium": 3.664,
-      "diesel": 4.446
+      "regular": 2.852,
+      "midgrade": 3.311,
+      "premium": 3.675,
+      "diesel": 4.403
     },
     {
       "chain": "Valero",
       "priceMode": "estimated",
-      "regular": 2.915,
-      "midgrade": 3.36,
-      "premium": 3.694,
-      "diesel": 4.466
+      "regular": 2.882,
+      "midgrade": 3.341,
+      "premium": 3.705,
+      "diesel": 4.423
     },
     {
       "chain": "Exxon",
       "priceMode": "estimated",
-      "regular": 2.985,
-      "midgrade": 3.43,
-      "premium": 3.764,
-      "diesel": 4.526
+      "regular": 2.952,
+      "midgrade": 3.411,
+      "premium": 3.775,
+      "diesel": 4.483
     },
     {
       "chain": "Conoco",
       "priceMode": "estimated",
-      "regular": 2.995,
-      "midgrade": 3.44,
-      "premium": 3.774,
-      "diesel": 4.526
+      "regular": 2.962,
+      "midgrade": 3.421,
+      "premium": 3.785,
+      "diesel": 4.483
     },
     {
       "chain": "Shell",
       "priceMode": "estimated",
-      "regular": 3.005,
-      "midgrade": 3.45,
-      "premium": 3.784,
-      "diesel": 4.536
+      "regular": 2.972,
+      "midgrade": 3.431,
+      "premium": 3.795,
+      "diesel": 4.493
     },
     {
       "chain": "Phillips 66",
       "priceMode": "estimated",
-      "regular": 3.015,
-      "midgrade": 3.46,
-      "premium": 3.794,
-      "diesel": 4.546
+      "regular": 2.982,
+      "midgrade": 3.441,
+      "premium": 3.805,
+      "diesel": 4.503
     },
     {
       "chain": "Chevron",
       "priceMode": "estimated",
-      "regular": 3.035,
-      "midgrade": 3.48,
-      "premium": 3.814,
-      "diesel": 4.556
+      "regular": 3.002,
+      "midgrade": 3.461,
+      "premium": 3.825,
+      "diesel": 4.513
     }
   ],
   "cities": {
     "houston-tx": {
       "chains": [
         {
+          "chain": "Mobil",
+          "regular": 2.55,
+          "station": "Mobil",
+          "address": "23307 Aldine Westfield Rd, Spring",
+          "stationCount": 2
+        },
+        {
           "chain": "HEB Gas",
           "regular": 2.63,
           "station": "HEB",
           "address": "29711 Jordan Crossing Blvd, Katy",
           "stationCount": 5
+        },
+        {
+          "chain": "Kroger",
+          "regular": 2.63,
+          "station": "Kroger",
+          "address": "1712 Spring Green Blvd , Katy",
+          "stationCount": 1
         },
         {
           "chain": "Costco",
@@ -108,29 +122,22 @@
           "chain": "Murphy USA",
           "regular": 2.63,
           "station": "Murphy USA",
-          "address": "25104 Market Place Dr., Katy",
-          "stationCount": 2
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.63,
-          "station": "7-Eleven",
-          "address": "1250 Pin Oak Rd, Katy",
+          "address": "4814 Hwy. 6, Houston",
           "stationCount": 1
         },
         {
-          "chain": "Shell",
-          "regular": 2.64,
-          "station": "Shell",
-          "address": "26150 Katy Fwy, Katy",
-          "stationCount": 3
+          "chain": "Speedy Stop",
+          "regular": 2.63,
+          "station": "Speedy Stop",
+          "address": "4981 SH-6 N, Houston",
+          "stationCount": 1
         },
         {
-          "chain": "Kroger",
+          "chain": "QuikTrip",
           "regular": 2.64,
-          "station": "Kroger",
-          "address": "1712 Spring Green Blvd , Katy",
-          "stationCount": 4
+          "station": "QuikTrip",
+          "address": "27820 Kingsland Blvd, Katy",
+          "stationCount": 1
         },
         {
           "chain": "Buc-ee's",
@@ -140,10 +147,17 @@
           "stationCount": 1
         },
         {
-          "chain": "QuikTrip",
-          "regular": 2.65,
-          "station": "QuikTrip",
-          "address": "27820 Kingsland Blvd, Katy",
+          "chain": "Shell",
+          "regular": 2.64,
+          "station": "Shell",
+          "address": "740 Katy-Fort Bend Rd, Katy",
+          "stationCount": 3
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.64,
+          "station": "7-Eleven",
+          "address": "1250 Pin Oak Rd, Katy",
           "stationCount": 1
         },
         {
@@ -154,25 +168,11 @@
           "stationCount": 1
         },
         {
-          "chain": "Mobil",
-          "regular": 2.65,
-          "station": "Mobil",
-          "address": "23307 Aldine Westfield Rd, Spring",
-          "stationCount": 1
-        },
-        {
           "chain": "Walmart Neighborhood Market",
           "regular": 2.65,
           "station": "Walmart Neighborhood Market",
           "address": "24809 Aldine Westfield Rd, Spring",
           "stationCount": 1
-        },
-        {
-          "chain": "Circle K",
-          "regular": 2.68,
-          "station": "Circle K",
-          "address": "2617 FM-1463, Katy",
-          "stationCount": 4
         },
         {
           "chain": "Unbranded",
@@ -186,35 +186,42 @@
           "regular": 2.69,
           "station": "Chevron",
           "address": "17102 W Little York Rd, Houston",
-          "stationCount": 1
+          "stationCount": 3
         },
         {
           "chain": "Exxon",
           "regular": 2.75,
           "station": "Exxon",
           "address": "550 W Grand Pkwy S, Katy",
-          "stationCount": 1
-        },
-        {
-          "chain": "Z's Corner Store",
-          "regular": 2.75,
-          "station": "Z's Corner Store",
-          "address": "17355 FM-529, Houston",
-          "stationCount": 1
+          "stationCount": 3
         },
         {
           "chain": "Valero",
           "regular": 2.75,
           "station": "Valero",
           "address": "16630 Clay Rd, Houston",
+          "stationCount": 2
+        },
+        {
+          "chain": "Circle K",
+          "regular": 2.76,
+          "station": "Circle K",
+          "address": "2230 N Fry Rd, Houston",
+          "stationCount": 1
+        },
+        {
+          "chain": "Z's Corner Store",
+          "regular": 2.77,
+          "station": "Z's Corner Store",
+          "address": "17355 FM-529, Houston",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "HEB Gas",
-        "station": "HEB",
-        "price": 2.63,
-        "address": "29711 Jordan Crossing Blvd, Katy"
+        "chain": "Mobil",
+        "station": "Mobil",
+        "price": 2.55,
+        "address": "23307 Aldine Westfield Rd, Spring"
       },
       "stationsSeen": 30,
       "zipsFetched": 5
@@ -222,95 +229,81 @@
     "dallas-tx": {
       "chains": [
         {
-          "chain": "Conoco",
-          "regular": 2.79,
-          "station": "Conoco",
-          "address": "1310 W Spring Valley Rd, Richardson",
-          "stationCount": 1
-        },
-        {
-          "chain": "RaceTrac",
-          "regular": 2.89,
-          "station": "RaceTrac",
-          "address": "2460 Luna Rd, Carrollton",
-          "stationCount": 2
-        },
-        {
           "chain": "Murphy USA",
-          "regular": 2.92,
+          "regular": 2.74,
           "station": "Murphy USA",
           "address": "1101 U.S. 80 Frontage Road, Mesquite",
           "stationCount": 3
         },
         {
-          "chain": "Shamrock",
-          "regular": 2.93,
-          "station": "Shamrock",
-          "address": "937 Barnes Bridge Rd, Mesquite",
-          "stationCount": 1
-        },
-        {
-          "chain": "Exxon",
-          "regular": 2.95,
-          "station": "Exxon",
-          "address": "15707 Hillcrest Rd, Dallas",
-          "stationCount": 6
-        },
-        {
-          "chain": "Valero",
-          "regular": 2.95,
-          "station": "Valero",
-          "address": "2146 N Josey Ln, Carrollton",
+          "chain": "QuikTrip",
+          "regular": 2.79,
+          "station": "QuikTrip",
+          "address": "5403 Arapaho Rd, Dallas",
           "stationCount": 3
         },
         {
           "chain": "Kroger",
-          "regular": 2.96,
+          "regular": 2.79,
           "station": "Kroger",
           "address": "17194 Preston Rd, Dallas",
           "stationCount": 2
         },
         {
-          "chain": "RaceWay",
-          "regular": 2.96,
-          "station": "RaceWay",
-          "address": "2400 N Galloway Ave, Mesquite",
-          "stationCount": 1
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.96,
-          "station": "QuikTrip",
-          "address": "4451 N Galloway Ave, Mesquite",
-          "stationCount": 3
-        },
-        {
           "chain": "7-Eleven",
-          "regular": 2.99,
+          "regular": 2.79,
           "station": "7-Eleven",
           "address": "3640 Gus Thomasson Rd, Mesquite",
           "stationCount": 3
         },
         {
-          "chain": "Shell",
-          "regular": 2.99,
-          "station": "Shell",
-          "address": "1431 Oates Dr, Mesquite",
+          "chain": "Valero",
+          "regular": 2.82,
+          "station": "Valero",
+          "address": "2146 N Josey Ln, Carrollton",
           "stationCount": 4
         },
         {
-          "chain": "Chevron",
-          "regular": 2.99,
-          "station": "Chevron",
-          "address": "2230 Marsh Ln, Carrollton",
+          "chain": "Shamrock",
+          "regular": 2.83,
+          "station": "Shamrock",
+          "address": "937 Barnes Bridge Rd, Mesquite",
           "stationCount": 1
+        },
+        {
+          "chain": "RaceTrac",
+          "regular": 2.85,
+          "station": "RaceTrac",
+          "address": "2460 Luna Rd, Carrollton",
+          "stationCount": 2
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.87,
+          "station": "Exxon",
+          "address": "1041 N Town East Blvd, Mesquite",
+          "stationCount": 7
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.88,
+          "station": "Shell",
+          "address": "2333 Oates Dr, Mesquite",
+          "stationCount": 3
+        },
+        {
+          "chain": "Chevron",
+          "regular": 2.88,
+          "station": "Chevron",
+          "address": "2213 Oates Dr, Mesquite",
+          "stationCount": 2
         }
       ],
       "cheapestOverall": {
-        "chain": "Conoco",
-        "station": "Conoco",
-        "price": 2.79,
-        "address": "1310 W Spring Valley Rd, Richardson"
+        "chain": "Murphy USA",
+        "station": "Murphy USA",
+        "price": 2.74,
+        "address": "1101 U.S. 80 Frontage Road, Mesquite"
       },
       "stationsSeen": 30,
       "zipsFetched": 5
@@ -318,87 +311,94 @@
     "austin-tx": {
       "chains": [
         {
-          "chain": "Murphy USA",
-          "regular": 2.69,
-          "station": "Murphy USA",
-          "address": "201 Walton Way Building B, Cedar Park",
-          "stationCount": 5
-        },
-        {
           "chain": "Costco",
-          "regular": 2.69,
+          "regular": 2.59,
           "station": "Costco",
           "address": "4601 183A Toll Rd, Cedar Park",
           "stationCount": 2
         },
         {
-          "chain": "7-Eleven",
-          "regular": 2.71,
-          "station": "7-Eleven",
-          "address": "900 W Whitestone Blvd, Cedar Park",
-          "stationCount": 2
-        },
-        {
-          "chain": "Valero",
-          "regular": 2.71,
-          "station": "Valero",
-          "address": "901 W Whitestone Blvd, Cedar Park",
-          "stationCount": 6
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.71,
-          "station": "QuikTrip",
-          "address": "2821 W Whitestone Blvd, Cedar Park",
-          "stationCount": 2
-        },
-        {
-          "chain": "American Fuels",
-          "regular": 2.74,
-          "station": "American Fuels",
-          "address": "525 W Ben White Blvd, Austin",
-          "stationCount": 1
-        },
-        {
           "chain": "Walmart",
-          "regular": 2.75,
+          "regular": 2.63,
           "station": "Walmart",
           "address": "140 Louis Henna Blvd, Round Rock",
           "stationCount": 1
         },
         {
           "chain": "Sam's Club",
-          "regular": 2.76,
+          "regular": 2.66,
           "station": "Sam's Club",
           "address": "9900 S IH-35, Austin",
           "stationCount": 1
         },
         {
+          "chain": "Circle K",
+          "regular": 2.69,
+          "station": "Circle K",
+          "address": "2881 Red Bud Ln, Round Rock",
+          "stationCount": 2
+        },
+        {
           "chain": "HEB Gas",
-          "regular": 2.76,
+          "regular": 2.69,
           "station": "H-E-B",
-          "address": "170 E Whitestone Blvd , Cedar Park",
-          "stationCount": 1
-        },
-        {
-          "chain": "Texaco",
-          "regular": 2.79,
-          "station": "Texaco",
-          "address": "719 W William Cannon Dr, Austin",
-          "stationCount": 1
-        },
-        {
-          "chain": "Shell",
-          "regular": 2.79,
-          "station": "Shell",
-          "address": "500 W William Cannon Dr, Austin",
+          "address": "1700 E Palm Valley Blvd, Round Rock",
           "stationCount": 3
         },
         {
-          "chain": "Fuel Z",
-          "regular": 2.79,
-          "station": "Fuel Z",
-          "address": "7811 S 1st St, Austin",
+          "chain": "QuikTrip",
+          "regular": 2.69,
+          "station": "QuikTrip",
+          "address": "901 S Bell Blvd, Cedar Park",
+          "stationCount": 3
+        },
+        {
+          "chain": "Randalls",
+          "regular": 2.69,
+          "station": "Randalls",
+          "address": "1400 Cypress Creek Rd, Cedar Park",
+          "stationCount": 2
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.69,
+          "station": "Exxon",
+          "address": "1000 Bell Blvd, Cedar Park",
+          "stationCount": 4
+        },
+        {
+          "chain": "JF",
+          "regular": 2.71,
+          "station": "JF",
+          "address": "101 Luther Dr, Georgetown",
+          "stationCount": 1
+        },
+        {
+          "chain": "Sunoco",
+          "regular": 2.73,
+          "station": "Sunoco",
+          "address": "1717 S Mays St, Round Rock",
+          "stationCount": 1
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.73,
+          "station": "7-Eleven",
+          "address": "1220 E New Hope Dr, Cedar Park",
+          "stationCount": 2
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.75,
+          "station": "Shell",
+          "address": "4111 S 1st St, Austin",
+          "stationCount": 4
+        },
+        {
+          "chain": "Speedy Stop",
+          "regular": 2.75,
+          "station": "Speedy Stop",
+          "address": "1007 Leander Rd, Georgetown",
           "stationCount": 1
         },
         {
@@ -409,32 +409,25 @@
           "stationCount": 1
         },
         {
-          "chain": "Chevron",
+          "chain": "Diamond Shamrock",
           "regular": 2.79,
-          "station": "Chevron",
-          "address": "409 W Palm Valley Blvd, Round Rock",
+          "station": "Diamond Shamrock",
+          "address": "1801 S Mays St, Round Rock",
           "stationCount": 1
         },
         {
-          "chain": "JF",
+          "chain": "Gulf",
           "regular": 2.79,
-          "station": "JF",
-          "address": "101 Luther Dr, Georgetown",
-          "stationCount": 1
-        },
-        {
-          "chain": "Speedy Stop",
-          "regular": 2.79,
-          "station": "Speedy Stop",
-          "address": "1007 Leander Rd, Georgetown",
+          "station": "Gulf",
+          "address": "500 S Bell Avenue, Cedar Park",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Murphy USA",
-        "station": "Murphy USA",
-        "price": 2.69,
-        "address": "201 Walton Way Building B, Cedar Park"
+        "chain": "Costco",
+        "station": "Costco",
+        "price": 2.59,
+        "address": "4601 183A Toll Rd, Cedar Park"
       },
       "stationsSeen": 30,
       "zipsFetched": 5
@@ -442,142 +435,163 @@
     "mcallen-tx": {
       "chains": [
         {
-          "chain": "Murphy USA",
-          "regular": 2.67,
-          "station": "Murphy USA",
-          "address": "3601 Nolana Ave, McAllen",
+          "chain": "Sam's Club",
+          "regular": 2.64,
+          "station": "Sam's Club",
+          "address": "7601 N 10th St, McAllen",
           "stationCount": 1
         },
         {
-          "chain": "Valero",
+          "chain": "Walmart Neighborhood Market",
+          "regular": 2.67,
+          "station": "Walmart Neighborhood Market",
+          "address": "2208 Dove Ave, McAllen",
+          "stationCount": 1
+        },
+        {
+          "chain": "HEB Gas",
+          "regular": 2.67,
+          "station": "H-E-B",
+          "address": "901 Trenton Rd, McAllen",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
           "regular": 2.69,
+          "station": "Murphy USA",
+          "address": "2700 Nolana Avenue, McAllen",
+          "stationCount": 1
+        },
+        {
+          "chain": "Stripes",
+          "regular": 2.69,
+          "station": "Stripes",
+          "address": "4621 N 23rd St, McAllen",
+          "stationCount": 2
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.71,
           "station": "Valero",
-          "address": "3901 N Ware Rd, McAllen",
-          "stationCount": 8
+          "address": "4829 N 10th St, McAllen",
+          "stationCount": 1
         },
         {
           "chain": "Circle K",
           "regular": 2.72,
           "station": "Circle K",
           "address": "4525 N Ware Rd, McAllen",
-          "stationCount": 1
+          "stationCount": 2
         },
         {
-          "chain": "7-Eleven",
-          "regular": 2.73,
-          "station": "7-Eleven",
-          "address": "4401 Pecan Blvd, McAllen",
-          "stationCount": 1
-        },
-        {
-          "chain": "Stripes",
-          "regular": 2.74,
-          "station": "Stripes",
-          "address": "720 S 10th St, McAllen",
+          "chain": "Sunoco",
+          "regular": 2.75,
+          "station": "Sunoco",
+          "address": "2900 W Nolana Ave, McAllen",
           "stationCount": 1
         },
         {
           "chain": "Exxon",
-          "regular": 2.74,
+          "regular": 3.19,
           "station": "Exxon",
-          "address": "2725 N 23rd St, McAllen",
-          "stationCount": 2
+          "address": "3624 Alburn Ave, McAllen",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Murphy USA",
-        "station": "Murphy USA",
-        "price": 2.67,
-        "address": "3601 Nolana Ave, McAllen"
+        "chain": "Sam's Club",
+        "station": "Sam's Club",
+        "price": 2.64,
+        "address": "7601 N 10th St, McAllen"
       },
-      "stationsSeen": 14,
+      "stationsSeen": 11,
       "zipsFetched": 2
     },
     "san-antonio-tx": {
       "chains": [
         {
-          "chain": "Exxon",
-          "regular": 2.75,
-          "station": "Exxon",
-          "address": "9445 Bandera Rd, San Antonio",
+          "chain": "Chevron",
+          "regular": 2.68,
+          "station": "Chevron",
+          "address": "10775 Potranco Rd, San Antonio",
           "stationCount": 1
         },
         {
           "chain": "Walmart Neighborhood Market",
-          "regular": 2.76,
+          "regular": 2.69,
           "station": "Walmart Neighborhood Market",
-          "address": "9005 FM-1560 N, San Antonio",
+          "address": "9418 Military Dr W, San Antonio",
           "stationCount": 2
         },
         {
-          "chain": "QuikTrip",
-          "regular": 2.77,
-          "station": "QuikTrip",
-          "address": "10134 Military Dr W, San Antonio",
+          "chain": "HEB Gas",
+          "regular": 2.69,
+          "station": "H-E-B",
+          "address": "6030 Montgomery Rd, San Antonio",
           "stationCount": 4
         },
         {
-          "chain": "Murphy USA",
-          "regular": 2.77,
-          "station": "Murphy USA",
-          "address": "6711 Leslie Road, San Antonio",
-          "stationCount": 3
-        },
-        {
-          "chain": "Circle K",
-          "regular": 2.79,
-          "station": "Circle K",
-          "address": "9310 W SL-1604 N, San Antonio",
-          "stationCount": 1
-        },
-        {
           "chain": "Valero",
-          "regular": 2.79,
+          "regular": 2.72,
           "station": "Valero",
-          "address": "1414 W SL-1604 N, San Antonio",
-          "stationCount": 9
+          "address": "7910 W SL-1604 N, San Antonio",
+          "stationCount": 5
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.74,
+          "station": "Exxon",
+          "address": "8928 Culebra Rd, San Antonio",
+          "stationCount": 4
         },
         {
           "chain": "Shell",
-          "regular": 2.81,
+          "regular": 2.82,
           "station": "Shell",
           "address": "8107 W SL-1604 N, San Antonio",
           "stationCount": 2
         },
         {
-          "chain": "HEB Gas",
-          "regular": 2.82,
-          "station": "H-E-B",
-          "address": "9900 Wurzbach Rd, San Antonio",
-          "stationCount": 4
-        },
-        {
-          "chain": "1604 Corner Store",
-          "regular": 2.85,
-          "station": "1604 Corner Store",
-          "address": "9100 W SL-1604 N, San Antonio",
-          "stationCount": 1
-        },
-        {
-          "chain": "Chevron",
-          "regular": 2.85,
-          "station": "Chevron",
-          "address": "3822 Colony Dr, San Antonio",
-          "stationCount": 1
-        },
-        {
           "chain": "7-Eleven",
-          "regular": 2.87,
+          "regular": 2.84,
           "station": "7-Eleven",
           "address": "2562 Jackson Keller Rd, San Antonio",
           "stationCount": 2
+        },
+        {
+          "chain": "Circle K",
+          "regular": 2.88,
+          "station": "Circle K",
+          "address": "14100 Culebra Rd, San Antonio",
+          "stationCount": 1
+        },
+        {
+          "chain": "QuikTrip",
+          "regular": 2.99,
+          "station": "QuikTrip",
+          "address": "11306 Huebner Rd, San Antonio",
+          "stationCount": 5
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.99,
+          "station": "Murphy USA",
+          "address": "7639 Nw Loop 410, San Antonio",
+          "stationCount": 3
+        },
+        {
+          "chain": "Rudy's",
+          "regular": 2.99,
+          "station": "Rudy's",
+          "address": "10623  Westover Hills Blvd, San Antonio",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Exxon",
-        "station": "Exxon",
-        "price": 2.75,
-        "address": "9445 Bandera Rd, San Antonio"
+        "chain": "Chevron",
+        "station": "Chevron",
+        "price": 2.68,
+        "address": "10775 Potranco Rd, San Antonio"
       },
       "stationsSeen": 30,
       "zipsFetched": 5
@@ -585,25 +599,46 @@
     "fort-worth-tx": {
       "chains": [
         {
-          "chain": "BJ's",
-          "regular": 2.59,
-          "station": "BJ's",
-          "address": "7241 Harris Pkwy, Fort Worth",
+          "chain": "Exxon",
+          "regular": 2.65,
+          "station": "Exxon",
+          "address": "3204 Alta Mere Dr, Fort Worth",
           "stationCount": 1
         },
         {
-          "chain": "Chevron",
+          "chain": "Walmart Neighborhood Market",
+          "regular": 2.67,
+          "station": "Walmart Neighborhood Market",
+          "address": "4550 Heritage Trace Pkwy, Fort Worth",
+          "stationCount": 1
+        },
+        {
+          "chain": "Walmart",
+          "regular": 2.67,
+          "station": "Walmart",
+          "address": "1301 FM-1187, Crowley",
+          "stationCount": 2
+        },
+        {
+          "chain": "DK",
           "regular": 2.68,
-          "station": "Chevron",
-          "address": "5745 Golden Triangle Blvd, Fort Worth",
+          "station": "DK",
+          "address": "2701 Green Oaks Rd, Fort Worth",
           "stationCount": 1
         },
         {
-          "chain": "Murphy USA",
+          "chain": "QuikTrip",
           "regular": 2.69,
-          "station": "Murphy Express",
-          "address": "3401 Joyce Dr, Fort Worth",
-          "stationCount": 5
+          "station": "QuikTrip",
+          "address": "2800 Alta Mere Dr, Fort Worth",
+          "stationCount": 4
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.69,
+          "station": "Valero",
+          "address": "7824 Camp Bowie W Blvd, Fort Worth",
+          "stationCount": 2
         },
         {
           "chain": "RaceTrac",
@@ -613,81 +648,53 @@
           "stationCount": 3
         },
         {
-          "chain": "Walmart",
-          "regular": 2.78,
-          "station": "Walmart",
-          "address": "5336 Golden Triangle Blvd, Fort Worth",
-          "stationCount": 2
+          "chain": "Murphy USA",
+          "regular": 2.69,
+          "station": "Murphy USA",
+          "address": "6740 West Vickery Blvd., Fort Worth",
+          "stationCount": 4
         },
         {
-          "chain": "Exxon",
-          "regular": 2.79,
-          "station": "Exxon",
-          "address": "3204 Alta Mere Dr, Fort Worth",
-          "stationCount": 2
-        },
-        {
-          "chain": "Valero",
-          "regular": 2.79,
-          "station": "Valero",
-          "address": "10800 N Beach St, Fort Worth",
-          "stationCount": 1
-        },
-        {
-          "chain": "Walmart Neighborhood Market",
-          "regular": 2.88,
-          "station": "Walmart Neighborhood Market",
-          "address": "4550 Heritage Trace Pkwy, Fort Worth",
+          "chain": "BJ's",
+          "regular": 2.69,
+          "station": "BJ's",
+          "address": "7241 Harris Pkwy, Fort Worth",
           "stationCount": 1
         },
         {
           "chain": "7-Eleven",
-          "regular": 2.89,
+          "regular": 2.69,
           "station": "7-Eleven",
-          "address": "6350 Camp Bowie Blvd, Fort Worth",
-          "stationCount": 5
-        },
-        {
-          "chain": "Pilot/Flying J",
-          "regular": 2.89,
-          "station": "Pilot",
-          "address": "2400 Alliance Gateway, Fort Worth",
-          "stationCount": 1
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.89,
-          "station": "QuikTrip",
-          "address": "3436 N Tarrant Pkwy, Fort Worth",
-          "stationCount": 3
-        },
-        {
-          "chain": "Texaco",
-          "regular": 2.89,
-          "station": "Texaco",
-          "address": "3953 FM-1187, Crowley",
-          "stationCount": 1
+          "address": "100 E Main St, Crowley",
+          "stationCount": 4
         },
         {
           "chain": "Kroger",
-          "regular": 2.93,
+          "regular": 2.75,
           "station": "Kroger",
-          "address": "1004 S Crowley Rd, Crowley",
-          "stationCount": 3
+          "address": "5241 N Tarrant Pkwy, Fort Worth",
+          "stationCount": 5
         },
         {
-          "chain": "Shamrock",
-          "regular": 2.95,
-          "station": "Shamrock",
-          "address": "8000 Chapin Rd, Benbrook",
+          "chain": "Chevron",
+          "regular": 2.77,
+          "station": "Chevron",
+          "address": "5745 Golden Triangle Blvd, Fort Worth",
+          "stationCount": 1
+        },
+        {
+          "chain": "Pilot/Flying J",
+          "regular": 2.79,
+          "station": "Pilot",
+          "address": "2400 Alliance Gateway, Fort Worth",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "BJ's",
-        "station": "BJ's",
-        "price": 2.59,
-        "address": "7241 Harris Pkwy, Fort Worth"
+        "chain": "Exxon",
+        "station": "Exxon",
+        "price": 2.65,
+        "address": "3204 Alta Mere Dr, Fort Worth"
       },
       "stationsSeen": 30,
       "zipsFetched": 5
@@ -696,17 +703,10 @@
       "chains": [
         {
           "chain": "Walmart",
-          "regular": 2.73,
+          "regular": 2.69,
           "station": "Walmart",
           "address": "7831 Paseo Del Norte, El Paso",
           "stationCount": 1
-        },
-        {
-          "chain": "Murphy USA",
-          "regular": 2.73,
-          "station": "Murphy USA",
-          "address": "7800 Paseo Del Notre Drive, El Paso",
-          "stationCount": 3
         },
         {
           "chain": "Speedway",
@@ -716,22 +716,15 @@
           "stationCount": 8
         },
         {
-          "chain": "Circle K",
-          "regular": 2.84,
-          "station": "Circle K",
-          "address": "1239 N Zaragoza Rd, El Paso",
-          "stationCount": 7
-        },
-        {
           "chain": "Costco",
-          "regular": 2.87,
+          "regular": 2.79,
           "station": "Costco",
           "address": "6101 Gateway Blvd W , El Paso",
           "stationCount": 1
         },
         {
           "chain": "Sam's Club",
-          "regular": 2.89,
+          "regular": 2.79,
           "station": "Sam's Club",
           "address": "7001 Gateway Blvd W, El Paso",
           "stationCount": 1
@@ -740,21 +733,35 @@
           "chain": "Alon",
           "regular": 2.94,
           "station": "Alon",
-          "address": "8382 Alameda Ave, El Paso",
+          "address": "850 N Zaragoza Rd, El Paso",
           "stationCount": 7
+        },
+        {
+          "chain": "Circle K",
+          "regular": 2.97,
+          "station": "Circle K",
+          "address": "513 Lomaland Dr, El Paso",
+          "stationCount": 6
         },
         {
           "chain": "Valero",
           "regular": 2.99,
           "station": "Valero",
-          "address": "6200 Edgemere Blvd, El Paso",
-          "stationCount": 2
+          "address": "201 S Americas Ave, El Paso",
+          "stationCount": 3
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 3.29,
+          "station": "Murphy USA",
+          "address": "7424 North Mesa, El Paso",
+          "stationCount": 3
         }
       ],
       "cheapestOverall": {
         "chain": "Walmart",
         "station": "Walmart",
-        "price": 2.73,
+        "price": 2.69,
         "address": "7831 Paseo Del Norte, El Paso"
       },
       "stationsSeen": 30,
@@ -763,6 +770,41 @@
     "arlington-tx": {
       "chains": [
         {
+          "chain": "Walmart",
+          "regular": 2.63,
+          "station": "Walmart",
+          "address": "4851 S Cooper St, Arlington",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.72,
+          "station": "Murphy USA",
+          "address": "701 W. Sublett Rd., Arlington",
+          "stationCount": 3
+        },
+        {
+          "chain": "Kroger",
+          "regular": 2.77,
+          "station": "Kroger",
+          "address": "5330 S Cooper St, Arlington",
+          "stationCount": 2
+        },
+        {
+          "chain": "RaceTrac",
+          "regular": 2.79,
+          "station": "RaceTrac",
+          "address": "4201 S Bowen Rd, Arlington",
+          "stationCount": 2
+        },
+        {
+          "chain": "VP Racing Fuels",
+          "regular": 2.79,
+          "station": "VP Racing Fuels",
+          "address": "1201 N Little School Rd, Arlington",
+          "stationCount": 1
+        },
+        {
           "chain": "Classic Minute Market",
           "regular": 2.8,
           "station": "Classic Minute Market",
@@ -770,45 +812,31 @@
           "stationCount": 1
         },
         {
-          "chain": "RaceTrac",
-          "regular": 2.89,
-          "station": "RaceTrac",
-          "address": "3310 S Cooper St, Arlington",
+          "chain": "QuikTrip",
+          "regular": 2.81,
+          "station": "QuikTrip",
+          "address": "3532 Matlock Rd, Arlington",
           "stationCount": 4
+        },
+        {
+          "chain": "Mobil",
+          "regular": 2.83,
+          "station": "Mobil",
+          "address": "2905 S Cooper St, Arlington",
+          "stationCount": 1
+        },
+        {
+          "chain": "DK",
+          "regular": 2.89,
+          "station": "DK",
+          "address": "1508 W Mayfield Rd, Arlington",
+          "stationCount": 1
         },
         {
           "chain": "Valero",
           "regular": 2.89,
           "station": "Valero",
-          "address": "615 W Abram St, Arlington",
-          "stationCount": 3
-        },
-        {
-          "chain": "BPT Mart",
-          "regular": 2.89,
-          "station": "BPT Mart",
-          "address": "2517 E Park Row Rd, Arlington",
-          "stationCount": 1
-        },
-        {
-          "chain": "Walmart",
-          "regular": 2.89,
-          "station": "Walmart",
-          "address": "4851 S Cooper St, Arlington",
-          "stationCount": 1
-        },
-        {
-          "chain": "Murphy USA",
-          "regular": 2.9,
-          "station": "Murphy Express",
-          "address": "5071 Little School Rd, Arlington",
-          "stationCount": 3
-        },
-        {
-          "chain": "VP Racing Fuels",
-          "regular": 2.9,
-          "station": "VP Racing Fuels",
-          "address": "1201 N Little School Rd, Arlington",
+          "address": "4359 Green Acres Circle, Arlington",
           "stationCount": 1
         },
         {
@@ -819,32 +847,11 @@
           "stationCount": 1
         },
         {
-          "chain": "Mobil",
-          "regular": 2.93,
-          "station": "Mobil",
-          "address": "2905 S Cooper St, Arlington",
+          "chain": "Phillips 66",
+          "regular": 2.99,
+          "station": "Phillips 66",
+          "address": "2603 Sublett Rd, Arlington",
           "stationCount": 1
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.96,
-          "station": "QuikTrip",
-          "address": "3532 Matlock Rd, Arlington",
-          "stationCount": 4
-        },
-        {
-          "chain": "Kroger",
-          "regular": 2.96,
-          "station": "Kroger",
-          "address": "5101 W Sublett Rd , Arlington",
-          "stationCount": 2
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.97,
-          "station": "7-Eleven",
-          "address": "2120 E Abram St, Arlington",
-          "stationCount": 4
         },
         {
           "chain": "Quick Track",
@@ -854,11 +861,11 @@
           "stationCount": 1
         },
         {
-          "chain": "Shell",
+          "chain": "E-Z Mart",
           "regular": 2.99,
-          "station": "Shell ",
-          "address": "5400 Matlock Rd, Arlington",
-          "stationCount": 2
+          "station": "E-Z Mart",
+          "address": "3785 SW Green Oaks Blvd, Arlington",
+          "stationCount": 1
         },
         {
           "chain": "Exxon",
@@ -866,107 +873,170 @@
           "station": "Exxon",
           "address": "4401 Kelly Elliott Rd, Arlington",
           "stationCount": 1
+        },
+        {
+          "chain": "Shell",
+          "regular": 3.23,
+          "station": "Shell",
+          "address": "4500 S Bowen Rd, Arlington",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Classic Minute Market",
-        "station": "Classic Minute Market",
-        "price": 2.8,
-        "address": "1900 W Arbrook Blvd, Arlington"
+        "chain": "Walmart",
+        "station": "Walmart",
+        "price": 2.63,
+        "address": "4851 S Cooper St, Arlington"
       },
-      "stationsSeen": 30,
+      "stationsSeen": 23,
       "zipsFetched": 3
     },
     "corpus-christi-tx": {
       "chains": [
         {
           "chain": "Sam's Club",
-          "regular": 2.73,
+          "regular": 2.7,
           "station": "Sam's Club",
           "address": "4833 S Padre Island Dr, Corpus Christi",
           "stationCount": 1
         },
         {
           "chain": "Walmart",
-          "regular": 2.74,
+          "regular": 2.73,
           "station": "Walmart",
           "address": "4111 S Staples St, Corpus Christi",
           "stationCount": 1
         },
         {
-          "chain": "Valero",
-          "regular": 2.78,
-          "station": "Valero",
-          "address": "4444 Weber Rd, Corpus Christi",
-          "stationCount": 4
-        },
-        {
           "chain": "Shell",
-          "regular": 2.83,
+          "regular": 2.77,
           "station": "Shell",
-          "address": "5801 S Staples St, Corpus Christi",
-          "stationCount": 3
+          "address": "5636 Weber Rd, Corpus Christi",
+          "stationCount": 1
         },
         {
           "chain": "HEB Gas",
-          "regular": 2.83,
+          "regular": 2.77,
           "station": "H-E-B",
-          "address": "4444 Kostoryz Rd, Corpus Christi",
-          "stationCount": 2
+          "address": "5801 Weber Rd, Corpus Christi",
+          "stationCount": 1
         },
         {
           "chain": "7-Eleven",
-          "regular": 2.84,
+          "regular": 2.8,
           "station": "7-Eleven",
           "address": "2125 Saratoga Blvd, Corpus Christi",
           "stationCount": 1
         },
         {
-          "chain": "Exxon",
-          "regular": 2.89,
-          "station": "Exxon",
-          "address": "3760 S Alameda St, Corpus Christi",
-          "stationCount": 2
+          "chain": "Valero",
+          "regular": 2.99,
+          "station": "Valero",
+          "address": "3958 Saratoga Blvd, Corpus Christi",
+          "stationCount": 1
         },
         {
           "chain": "Sunoco",
-          "regular": 2.93,
+          "regular": 3.09,
           "station": "Sunoco",
-          "address": "6814 Weber Rd, Corpus Christi",
+          "address": "3202 Tiger Ln, Corpus Christi",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
         "chain": "Sam's Club",
         "station": "Sam's Club",
-        "price": 2.73,
+        "price": 2.7,
         "address": "4833 S Padre Island Dr, Corpus Christi"
       },
-      "stationsSeen": 15,
+      "stationsSeen": 7,
       "zipsFetched": 3
     },
     "plano-tx": {
       "chains": [
         {
           "chain": "QuikTrip",
-          "regular": 2.65,
+          "regular": 2.62,
           "station": "QuikTrip",
           "address": "4608 W Plano Pkwy, Plano",
-          "stationCount": 2
+          "stationCount": 5
         },
         {
-          "chain": "Costco",
-          "regular": 2.69,
-          "station": "Costco",
-          "address": "1701 Dallas Pkwy  , Plano",
+          "chain": "Costo",
+          "regular": 2.66,
+          "station": "Costo",
+          "address": "3800 N Central Expy, Plano",
           "stationCount": 1
         },
         {
-          "chain": "Shell",
-          "regular": 2.79,
-          "station": "Shell",
-          "address": "4001 W Parker Rd, Plano",
+          "chain": "Costco",
+          "regular": 2.66,
+          "station": "Costco",
+          "address": "3800 N Central Expy, Plano",
+          "stationCount": 2
+        },
+        {
+          "chain": "Sam's Club",
+          "regular": 2.67,
+          "station": "Sam's Club",
+          "address": "1200 E Spring Creek Pkwy, Plano",
+          "stationCount": 1
+        },
+        {
+          "chain": "HEB Gas",
+          "regular": 2.69,
+          "station": "H-E-B",
+          "address": "5925 Preston Rd, Plano",
+          "stationCount": 1
+        },
+        {
+          "chain": "Kroger",
+          "regular": 2.69,
+          "station": "Kroger",
+          "address": "4017 14th St, Plano",
+          "stationCount": 2
+        },
+        {
+          "chain": "RaceTrac",
+          "regular": 2.69,
+          "station": "RaceTrac",
+          "address": "2301 E Parker Rd, Plano",
           "stationCount": 3
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.73,
+          "station": "Shell",
+          "address": "2750 E Pres George Bush Hwy, Richardson",
+          "stationCount": 5
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.79,
+          "station": "7-Eleven",
+          "address": "4601 W Park Blvd, Plano",
+          "stationCount": 4
+        },
+        {
+          "chain": "Chevron",
+          "regular": 2.79,
+          "station": "Chevron",
+          "address": "2910 N Central Expy, Plano",
+          "stationCount": 2
+        },
+        {
+          "chain": "Value Food Store",
+          "regular": 2.79,
+          "station": "Value Food Store",
+          "address": "3209 Ave K, Plano",
+          "stationCount": 1
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.89,
+          "station": "Exxon",
+          "address": "5940 W Park Blvd, Plano",
+          "stationCount": 1
         },
         {
           "chain": "Conoco",
@@ -976,141 +1046,113 @@
           "stationCount": 1
         },
         {
-          "chain": "7-Eleven",
+          "chain": "Sunoco",
           "regular": 2.99,
-          "station": "7-Eleven",
-          "address": "5965 Dallas Pkwy, Plano",
-          "stationCount": 3
-        },
-        {
-          "chain": "Chevron",
-          "regular": 2.99,
-          "station": "Chevron",
-          "address": "5101 W Park Blvd, Plano",
-          "stationCount": 1
-        },
-        {
-          "chain": "Exxon",
-          "regular": 2.99,
-          "station": "Exxon",
-          "address": "5940 W Park Blvd, Plano",
-          "stationCount": 1
-        },
-        {
-          "chain": "HEB Gas",
-          "regular": 2.99,
-          "station": "H-E-B",
-          "address": "5925 Preston Rd, Plano",
+          "station": "Sunoco",
+          "address": "5960 Dallas Pkwy, Plano",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
         "chain": "QuikTrip",
         "station": "QuikTrip",
-        "price": 2.65,
+        "price": 2.62,
         "address": "4608 W Plano Pkwy, Plano"
       },
-      "stationsSeen": 13,
+      "stationsSeen": 30,
       "zipsFetched": 3
     },
     "lubbock-tx": {
       "chains": [
         {
-          "chain": "Costco",
-          "regular": 3.76,
-          "station": "Costco",
-          "address": "6020 34th St, Lubbock",
-          "stationCount": 1
-        },
-        {
-          "chain": "Sam's Club",
-          "regular": 3.77,
-          "station": "Sam's Club",
-          "address": "6016 Marsha Sharp Fwy , Lubbock",
-          "stationCount": 1
-        },
-        {
-          "chain": "Murphy USA",
-          "regular": 3.85,
-          "station": "Murphy USA",
-          "address": "3401 West Loop 289, Lubbock",
-          "stationCount": 4
-        },
-        {
-          "chain": "Phillips 66",
-          "regular": 3.85,
-          "station": "Phillips 66",
-          "address": "5725 19th St, Lubbock",
-          "stationCount": 4
-        },
-        {
           "chain": "Alon",
-          "regular": 3.89,
+          "regular": 2.58,
           "station": "Alon",
-          "address": "9802 Slide Rd, Lubbock",
-          "stationCount": 5
+          "address": "7822 82nd St, Lubbock",
+          "stationCount": 2
         },
         {
           "chain": "HEB Gas",
-          "regular": 3.89,
+          "regular": 2.59,
           "station": "H-E-B",
           "address": "4405 114th St, Lubbock",
           "stationCount": 1
         },
         {
-          "chain": "Circle K",
-          "regular": 3.92,
-          "station": "Circle K",
-          "address": "3402 Milwaukee Ave, Lubbock",
+          "chain": "Phillips 66",
+          "regular": 2.63,
+          "station": "Phillips 66",
+          "address": "5802 98th St, Lubbock",
           "stationCount": 5
         },
         {
-          "chain": "Valero",
-          "regular": 3.99,
-          "station": "Valero",
-          "address": "5112 114th St, Lubbock",
+          "chain": "Circle K",
+          "regular": 2.63,
+          "station": "Circle K",
+          "address": "11315 Frankford Ave, Lubbock",
           "stationCount": 3
         },
         {
           "chain": "E-Z Mart",
-          "regular": 3.99,
+          "regular": 2.63,
           "station": "E-Z Mart",
           "address": "7402 Quaker Ave, Lubbock",
+          "stationCount": 2
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.69,
+          "station": "Valero",
+          "address": "5112 114th St, Lubbock",
+          "stationCount": 2
+        },
+        {
+          "chain": "Toot’n Totum",
+          "regular": 2.83,
+          "station": "Toot’n Totum",
+          "address": "7303 82nd St, Lubbock",
           "stationCount": 1
         },
         {
-          "chain": "Pak-A-Sak",
-          "regular": 3.99,
-          "station": "Pak-A-Sak",
-          "address": "9703 Upland Ave, Lubbock",
+          "chain": "Murphy USA",
+          "regular": 2.89,
+          "station": "Murphy USA",
+          "address": "5113 82nd St., Lubbock",
           "stationCount": 2
         },
         {
-          "chain": "Toot'n Totum",
-          "regular": 3.99,
-          "station": "Toot'n Totum",
-          "address": "5024 Milwaukee Ave, Lubbock",
-          "stationCount": 2
-        },
-        {
-          "chain": "United Express.",
-          "regular": 3.99,
-          "station": "United Express.",
-          "address": "3405 50th St, Lubbock",
+          "chain": "Conoco",
+          "regular": 2.99,
+          "station": "Conoco",
+          "address": "5746 82nd St, Lubbock",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Costco",
-        "station": "Costco",
-        "price": 3.76,
-        "address": "6020 34th St, Lubbock"
+        "chain": "Alon",
+        "station": "Alon",
+        "price": 2.58,
+        "address": "7822 82nd St, Lubbock"
       },
-      "stationsSeen": 30,
+      "stationsSeen": 19,
       "zipsFetched": 3
     },
     "laredo-tx": {
       "chains": [
+        {
+          "chain": "Sam's Club",
+          "regular": 2.69,
+          "station": "Sam's Club",
+          "address": "4810 San Bernardo Ave, Laredo",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.73,
+          "station": "Murphy Express",
+          "address": "10714 International Blvd., Laredo",
+          "stationCount": 4
+        },
         {
           "chain": "Walmart",
           "regular": 2.73,
@@ -1119,74 +1161,67 @@
           "stationCount": 2
         },
         {
-          "chain": "Murphy USA",
-          "regular": 2.74,
-          "station": "Murphy Express",
-          "address": "10714 International Blvd., Laredo",
-          "stationCount": 3
-        },
-        {
           "chain": "HEB Gas",
-          "regular": 2.74,
+          "regular": 2.73,
           "station": "H-E-B",
           "address": "7811 McPherson Rd, Laredo",
+          "stationCount": 4
+        },
+        {
+          "chain": "QuikTrip",
+          "regular": 2.74,
+          "station": "QuikTrip",
+          "address": "4901 E Saunders St, Laredo",
           "stationCount": 2
         },
         {
-          "chain": "Valero",
-          "regular": 2.76,
-          "station": "Valero",
-          "address": "2441 San Isidro Pkwy, Laredo",
-          "stationCount": 12
-        },
-        {
-          "chain": "Exxon",
-          "regular": 2.76,
-          "station": "Exxon",
-          "address": "9101 McPherson Ave, Laredo",
-          "stationCount": 3
-        },
-        {
-          "chain": "Pilot/Flying J",
-          "regular": 2.77,
-          "station": "Pilot",
-          "address": "1101 Uniroyal Dr, Laredo",
-          "stationCount": 3
-        },
-        {
           "chain": "Love's",
-          "regular": 2.77,
+          "regular": 2.75,
           "station": "Love's Travel Stop",
           "address": "101 Pinnacle Rd, Laredo",
           "stationCount": 1
         },
         {
-          "chain": "QuikTrip",
-          "regular": 2.78,
-          "station": "QuikTrip",
-          "address": "14025 FM-1472, Laredo",
+          "chain": "Valero",
+          "regular": 2.75,
+          "station": "Valero",
+          "address": "15118 Mines Rd, Laredo",
+          "stationCount": 9
+        },
+        {
+          "chain": "Pilot/Flying J",
+          "regular": 2.75,
+          "station": "Flying J",
+          "address": "1011 Beltway Pkwy, Laredo",
           "stationCount": 2
         },
         {
           "chain": "7-Eleven",
-          "regular": 2.81,
+          "regular": 2.76,
           "station": "7-Eleven",
           "address": "218 Bob Bullock Loop, Laredo",
-          "stationCount": 1
+          "stationCount": 2
         },
         {
           "chain": "Stripes",
-          "regular": 2.84,
+          "regular": 2.78,
           "station": "Stripes",
-          "address": "5301 McPherson Ave, Laredo",
+          "address": "3302 Lomas Del Sur Blvd, Laredo",
           "stationCount": 1
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.85,
+          "station": "Exxon",
+          "address": "9811 Bob Bullock Loop, Laredo",
+          "stationCount": 2
         }
       ],
       "cheapestOverall": {
-        "chain": "Walmart",
-        "station": "Walmart",
-        "price": 2.73,
-        "address": "2615 Bob Bullock Lp, Laredo"
+        "chain": "Sam's Club",
+        "station": "Sam's Club",
+        "price": 2.69,
+        "address": "4810 San Bernardo Ave, Laredo"
       },
       "stationsSeen": 30,
       "zipsFetched": 3
@@ -1194,79 +1229,79 @@
     "irving-tx": {
       "chains": [
         {
+          "chain": "Sam's Club",
+          "regular": 2.74,
+          "station": "Sam's Club",
+          "address": "1213 Market Place Blvd, Irving",
+          "stationCount": 1
+        },
+        {
           "chain": "RaceTrac",
-          "regular": 2.85,
+          "regular": 2.76,
           "station": "RaceTrac",
-          "address": "3510 Carbon Rd, Irving",
-          "stationCount": 1
-        },
-        {
-          "chain": "Murphy USA",
-          "regular": 2.87,
-          "station": "Murphy Express",
-          "address": "5140 N. Beltline Rd, Irving",
-          "stationCount": 1
-        },
-        {
-          "chain": "Super Fuels",
-          "regular": 2.87,
-          "station": "Super Fuels",
-          "address": "4455 W Northgate Dr, Irving",
-          "stationCount": 1
-        },
-        {
-          "chain": "Exxon",
-          "regular": 2.89,
-          "station": "Exxon",
-          "address": "5420 N MacArthur Blvd, Irving",
-          "stationCount": 1
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.89,
-          "station": "7-Eleven",
-          "address": "3321 W Walnut Hill Ln, Irving",
+          "address": "8400 N Beltline Rd, Irving",
           "stationCount": 1
         },
         {
           "chain": "QuikTrip",
-          "regular": 2.89,
+          "regular": 2.79,
           "station": "QuikTrip",
-          "address": "4301  N Belt Line Rd, Irving",
+          "address": "7575 N Belt Line Rd, Irving",
           "stationCount": 1
         },
         {
-          "chain": "Circle K",
-          "regular": 2.91,
-          "station": "Circle K",
-          "address": "5401 N Macarthur Blvd, Irving",
-          "stationCount": 1
+          "chain": "Exxon",
+          "regular": 2.82,
+          "station": "Exxon",
+          "address": "8235 Esters Blvd, Irving",
+          "stationCount": 3
         },
         {
-          "chain": "Shamrock",
-          "regular": 2.95,
-          "station": "Shamrock",
-          "address": "3700 N Cheyenne St, Irving",
+          "chain": "Shell",
+          "regular": 2.99,
+          "station": "Shell",
+          "address": "9975 MacArthur Blvd, Irving",
+          "stationCount": 3
+        },
+        {
+          "chain": "Chevron",
+          "regular": 2.99,
+          "station": "Chevron",
+          "address": "8600 MacArthur Blvd, Irving",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "RaceTrac",
-        "station": "RaceTrac",
-        "price": 2.85,
-        "address": "3510 Carbon Rd, Irving"
+        "chain": "Sam's Club",
+        "station": "Sam's Club",
+        "price": 2.74,
+        "address": "1213 Market Place Blvd, Irving"
       },
-      "stationsSeen": 8,
+      "stationsSeen": 10,
       "zipsFetched": 3
     },
     "garland-tx": {
       "chains": [
+        {
+          "chain": "Murphy USA",
+          "regular": 2.64,
+          "station": "Murphy Express",
+          "address": "5362 N Garland Ave, Garland",
+          "stationCount": 2
+        },
         {
           "chain": "Whip In",
           "regular": 2.69,
           "station": "Whip In",
           "address": "3405 Broadway Blvd, Garland",
           "stationCount": 1
+        },
+        {
+          "chain": "RaceTrac",
+          "regular": 2.75,
+          "station": "RaceTrac",
+          "address": "2602 Lavon Dr, Garland",
+          "stationCount": 5
         },
         {
           "chain": "LA VERDE",
@@ -1283,73 +1318,45 @@
           "stationCount": 1
         },
         {
-          "chain": "Murphy USA",
-          "regular": 2.87,
-          "station": "Murphy Express",
-          "address": "5362 N Garland Ave, Garland",
+          "chain": "Texaco",
+          "regular": 2.84,
+          "station": "Texaco",
+          "address": "3501 Forest Ln, Garland",
           "stationCount": 2
         },
         {
-          "chain": "RaceTrac",
-          "regular": 2.89,
-          "station": "RaceTrac",
-          "address": "6421 Broadway Blvd, Garland",
-          "stationCount": 5
+          "chain": "7-Eleven",
+          "regular": 2.85,
+          "station": "7-Eleven",
+          "address": "501 E IH-30, Garland",
+          "stationCount": 2
         },
         {
           "chain": "Shell",
-          "regular": 2.89,
+          "regular": 2.85,
           "station": "Shell",
           "address": "450 E IH-30, Garland",
           "stationCount": 3
         },
         {
-          "chain": "Texaco",
-          "regular": 2.89,
-          "station": "Texaco",
-          "address": "862 Belt Line Rd, Garland",
-          "stationCount": 2
+          "chain": "QuikTrip",
+          "regular": 2.85,
+          "station": "QuikTrip",
+          "address": "524 E IH-30, Garland",
+          "stationCount": 4
         },
         {
           "chain": "Valero",
-          "regular": 2.89,
+          "regular": 2.85,
           "station": "Valero",
-          "address": "829 W Miller Rd, Garland",
-          "stationCount": 2
+          "address": "509 W Ave D, Garland",
+          "stationCount": 4
         },
         {
           "chain": "Sam's Club",
           "regular": 2.9,
           "station": "Sam's Club",
           "address": "5150 N Garland Ave, Garland",
-          "stationCount": 1
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.95,
-          "station": "QuikTrip",
-          "address": "524 E IH-30, Garland",
-          "stationCount": 4
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.95,
-          "station": "7-Eleven",
-          "address": "6122 Broadway Blvd, Garland",
-          "stationCount": 2
-        },
-        {
-          "chain": "E-Z Mart",
-          "regular": 2.95,
-          "station": "E-Z Mart",
-          "address": "4102 Bobtown Rd, Garland",
-          "stationCount": 1
-        },
-        {
-          "chain": "Kroger",
-          "regular": 2.96,
-          "station": "Kroger",
-          "address": "1406 W Walnut Rd, Garland",
           "stationCount": 1
         },
         {
@@ -1360,25 +1367,25 @@
           "stationCount": 2
         },
         {
-          "chain": "Shamrock",
-          "regular": 2.98,
-          "station": "Shamrock",
-          "address": "1106 Rowlett Rd, Garland",
+          "chain": "E-Z Mart",
+          "regular": 2.99,
+          "station": "E-Z Mart",
+          "address": "4102 Bobtown Rd, Garland",
           "stationCount": 1
         },
         {
           "chain": "Chevron",
           "regular": 2.99,
           "station": "Chevron",
-          "address": "5150 Duck Creek Dr, Garland",
+          "address": "3310 Lavon Dr, Garland",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Whip In",
-        "station": "Whip In",
-        "price": 2.69,
-        "address": "3405 Broadway Blvd, Garland"
+        "chain": "Murphy USA",
+        "station": "Murphy Express",
+        "price": 2.64,
+        "address": "5362 N Garland Ave, Garland"
       },
       "stationsSeen": 30,
       "zipsFetched": 3
@@ -1386,273 +1393,273 @@
     "frisco-tx": {
       "chains": [
         {
-          "chain": "Costco",
-          "regular": 3.55,
-          "station": "Costco",
-          "address": "11220 Dallas Pkwy, Frisco",
-          "stationCount": 1
-        },
-        {
-          "chain": "Exxon",
-          "regular": 3.55,
-          "station": "Exxon",
-          "address": "11655 Preston Rd, Frisco",
+          "chain": "Walmart",
+          "regular": 2.65,
+          "station": "Walmart",
+          "address": "12220 FM 423, Frisco",
           "stationCount": 2
         },
         {
-          "chain": "7-Eleven",
-          "regular": 3.55,
-          "station": "7-Eleven",
-          "address": "10820 Eldorado Pkwy, Frisco",
-          "stationCount": 7
+          "chain": "Costco",
+          "regular": 2.66,
+          "station": "Costco",
+          "address": "5785 Eldorado Pkwy, Frisco, TX 75034, Frisco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.69,
+          "station": "Valero",
+          "address": "11801 FM-423, Little Elm",
+          "stationCount": 2
         },
         {
           "chain": "QuikTrip",
-          "regular": 3.55,
+          "regular": 2.69,
           "station": "QuikTrip",
           "address": "2181 FM-423, Little Elm",
           "stationCount": 3
         },
         {
-          "chain": "Shell",
-          "regular": 3.58,
-          "station": "Shell",
-          "address": "249 Main St, Frisco",
-          "stationCount": 1
-        },
-        {
-          "chain": "Kroger",
-          "regular": 3.59,
-          "station": "Kroger",
-          "address": "3205 Main St, Frisco",
-          "stationCount": 3
-        },
-        {
-          "chain": "Walmart",
-          "regular": 3.59,
-          "station": "Walmart",
-          "address": "335 Stonebrook Pkwy, Frisco",
-          "stationCount": 3
-        },
-        {
-          "chain": "RaceTrac",
-          "regular": 3.59,
-          "station": "RaceTrac",
-          "address": "5353 Panther Creek Pkwy, Frisco",
-          "stationCount": 5
-        },
-        {
-          "chain": "TXB",
-          "regular": 3.61,
-          "station": "TXB",
-          "address": "15355 Preston Rd, Frisco",
-          "stationCount": 1
-        },
-        {
-          "chain": "Valero",
-          "regular": 3.63,
-          "station": "Valero",
-          "address": "6529 Dallas Pkwy, Frisco",
-          "stationCount": 1
-        },
-        {
-          "chain": "Murphy USA",
-          "regular": 3.65,
-          "station": "Murphy Express",
-          "address": "9050 Coit Rd, Frisco",
-          "stationCount": 1
-        },
-        {
           "chain": "HEB Gas",
-          "regular": 3.65,
+          "regular": 2.75,
           "station": "H-E-B",
           "address": "4800 Main St, Frisco",
           "stationCount": 1
         },
         {
-          "chain": "Circle K",
-          "regular": 3.68,
-          "station": "Circle K",
-          "address": "12626 Eldorado Pkwy, Frisco",
+          "chain": "Exxon",
+          "regular": 2.79,
+          "station": "Exxon",
+          "address": "6733 Main St, Frisco",
+          "stationCount": 3
+        },
+        {
+          "chain": "RaceTrac",
+          "regular": 2.79,
+          "station": "RaceTrac",
+          "address": "4740 Main St, Frisco",
+          "stationCount": 4
+        },
+        {
+          "chain": "Tom Thumb",
+          "regular": 2.79,
+          "station": "Tom Thumb Express",
+          "address": "5510 FM 423, Frisco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Kroger",
+          "regular": 2.85,
+          "station": "Kroger",
+          "address": "3205 Main St, Frisco",
+          "stationCount": 3
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.88,
+          "station": "7-Eleven",
+          "address": "7225 Preston Rd, Frisco",
+          "stationCount": 4
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.88,
+          "station": "Shell",
+          "address": "249 Main St, Frisco",
+          "stationCount": 1
+        },
+        {
+          "chain": "TXB",
+          "regular": 2.89,
+          "station": "TXB",
+          "address": "15355 Preston Rd, Frisco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Market Street",
+          "regular": 2.96,
+          "station": "Market Street",
+          "address": "11999 Dallas Pkwy, Frisco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Chevron",
+          "regular": 2.99,
+          "station": "Chevron",
+          "address": "7227 W Main St, Frisco",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Costco",
-        "station": "Costco",
-        "price": 3.55,
-        "address": "11220 Dallas Pkwy, Frisco"
+        "chain": "Walmart",
+        "station": "Walmart",
+        "price": 2.65,
+        "address": "12220 FM 423, Frisco"
       },
-      "stationsSeen": 30,
+      "stationsSeen": 28,
       "zipsFetched": 3
     },
     "mckinney-tx": {
       "chains": [
         {
-          "chain": "Sam's Club",
-          "regular": 3.62,
-          "station": "Sam's Club",
-          "address": "1670 W University Dr, McKinney",
-          "stationCount": 1
-        },
-        {
-          "chain": "Murphy USA",
-          "regular": 3.64,
-          "station": "Murphy USA",
-          "address": "9091 West University Drive, McKinney",
-          "stationCount": 3
-        },
-        {
-          "chain": "Costco",
-          "regular": 3.64,
-          "station": "Costco",
-          "address": "3650 W University Dr, McKinney",
-          "stationCount": 1
-        },
-        {
-          "chain": "Valero",
-          "regular": 3.68,
-          "station": "Valero",
-          "address": "1710 Independence Pkwy, McKinney",
-          "stationCount": 1
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 3.68,
-          "station": "7-Eleven",
-          "address": "3601 Virginia Pkwy, McKinney",
-          "stationCount": 6
-        },
-        {
-          "chain": "Walmart Neighborhood Market",
-          "regular": 3.68,
-          "station": "Walmart Neighborhood Market",
-          "address": "3450 Virginia Pkwy, McKinney",
-          "stationCount": 1
-        },
-        {
-          "chain": "Circle K",
-          "regular": 3.69,
-          "station": "Circle K",
-          "address": "5310 Alma Rd, McKinney",
-          "stationCount": 2
-        },
-        {
-          "chain": "Exxon",
-          "regular": 3.69,
-          "station": "Exxon",
-          "address": "8400 SH-121 S, McKinney",
-          "stationCount": 1
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 3.69,
-          "station": "QuikTrip",
-          "address": "4151 Stacy Rd , McKinney",
-          "stationCount": 4
-        },
-        {
-          "chain": "RaceTrac",
-          "regular": 3.69,
-          "station": "RaceTrac",
-          "address": "2152 Virginia Pkwy, McKinney",
-          "stationCount": 4
-        },
-        {
-          "chain": "Signature Car Wash",
-          "regular": 3.69,
-          "station": "Signature Car Wash",
-          "address": "902 N Central Expy, McKinney",
+          "chain": "goodstop by Casey's",
+          "regular": 2.65,
+          "station": "goodstop by Casey's",
+          "address": "101 S Central Expressway, McKinney",
           "stationCount": 1
         },
         {
           "chain": "HEB Gas",
-          "regular": 3.69,
+          "regular": 2.69,
           "station": "H-E-B",
           "address": "8900 Eldorado Pkwy, McKinney",
           "stationCount": 1
         },
         {
-          "chain": "Kroger",
-          "regular": 3.69,
-          "station": "Kroger",
-          "address": "1801 N Lake Forest Dr, McKinney",
+          "chain": "Murphy USA",
+          "regular": 2.78,
+          "station": "Murphy USA",
+          "address": "5251 Mckinney Ranch Parkway, McKinney",
           "stationCount": 1
         },
         {
-          "chain": "Walmart",
-          "regular": 3.69,
-          "station": "Walmart",
-          "address": "2041 Redbud Blvd, McKinney",
+          "chain": "Tom Thumb",
+          "regular": 2.79,
+          "station": "Tom Thumb",
+          "address": "3001 Hardin Blvd, McKinney",
+          "stationCount": 1
+        },
+        {
+          "chain": "Circle K",
+          "regular": 2.79,
+          "station": "Circle K",
+          "address": "5310 Alma Rd, McKinney",
+          "stationCount": 1
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.79,
+          "station": "Exxon",
+          "address": "8400 SH-121 S, McKinney",
           "stationCount": 2
         },
         {
+          "chain": "QuikTrip",
+          "regular": 2.79,
+          "station": "QuikTrip",
+          "address": "7349 S Custer Rd, McKinney",
+          "stationCount": 2
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.79,
+          "station": "Valero",
+          "address": "1710 Independence Pkwy, McKinney",
+          "stationCount": 1
+        },
+        {
+          "chain": "RaceTrac",
+          "regular": 2.79,
+          "station": "RaceTrac",
+          "address": "5588 S Lake Forest Dr, McKinney",
+          "stationCount": 2
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.82,
+          "station": "7-Eleven",
+          "address": "3100 Eldorado Pkwy, McKinney",
+          "stationCount": 5
+        },
+        {
+          "chain": "United Express",
+          "regular": 2.99,
+          "station": "United Express",
+          "address": "6100 W Eldorado Pkwy, McKinney",
+          "stationCount": 1
+        },
+        {
           "chain": "Shell",
-          "regular": 3.69,
+          "regular": 3.09,
           "station": "Shell",
-          "address": "1814 N Central Expy, McKinney",
+          "address": "4951 Eldorado Pkwy, McKinney",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Sam's Club",
-        "station": "Sam's Club",
-        "price": 3.62,
-        "address": "1670 W University Dr, McKinney"
+        "chain": "goodstop by Casey's",
+        "station": "goodstop by Casey's",
+        "price": 2.65,
+        "address": "101 S Central Expressway, McKinney"
       },
-      "stationsSeen": 30,
+      "stationsSeen": 19,
       "zipsFetched": 3
     },
     "grand-prairie-tx": {
       "chains": [
         {
-          "chain": "Chevron",
-          "regular": 2.84,
-          "station": "Chevron",
-          "address": "525 W Main St, Grand Prairie",
-          "stationCount": 4
+          "chain": "Valero",
+          "regular": 2.79,
+          "station": "Valero",
+          "address": "1622  N SH-360, Grand Prairie",
+          "stationCount": 1
         },
         {
           "chain": "RaceTrac",
-          "regular": 2.89,
+          "regular": 2.83,
           "station": "RaceTrac",
           "address": "1851 W Trinity Blvd, Grand Prairie",
           "stationCount": 3
         },
         {
-          "chain": "7-Eleven",
-          "regular": 2.99,
-          "station": "7-Eleven",
-          "address": "2105 N SH-360 Suite B, Grand Prairie",
+          "chain": "Chevron",
+          "regular": 2.85,
+          "station": "Chevron",
+          "address": "115 N Carrier Pkwy, Grand Prairie",
           "stationCount": 3
         },
         {
           "chain": "Mr. Fuel",
-          "regular": 2.99,
+          "regular": 2.86,
           "station": "Mr. Fuel",
           "address": "3206 W Trinity Blvd, Grand Prairie",
           "stationCount": 1
         },
         {
+          "chain": "Circle K",
+          "regular": 2.89,
+          "station": "Circle K",
+          "address": "2475 W Tarrant Rd, Grand Prairie",
+          "stationCount": 1
+        },
+        {
           "chain": "QuikTrip",
-          "regular": 2.99,
+          "regular": 2.89,
           "station": "QuikTrip",
-          "address": "1110 N Belt Line Rd, Grand Prairie",
+          "address": "1206 W Main St, Grand Prairie",
           "stationCount": 2
         },
         {
           "chain": "Texaco",
-          "regular": 2.99,
+          "regular": 2.89,
           "station": "Texaco",
           "address": "1612 E Main St, Grand Prairie",
           "stationCount": 2
         },
         {
-          "chain": "Circle K",
-          "regular": 2.99,
-          "station": "Circle K",
-          "address": "2475 W Tarrant Rd, Grand Prairie",
+          "chain": "Shell",
+          "regular": 2.89,
+          "station": "Shell",
+          "address": "925 N Belt Line Rd, Grand Prairie",
           "stationCount": 1
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.93,
+          "station": "7-Eleven",
+          "address": "1605 N Carrier Pkwy, Grand Prairie",
+          "stationCount": 3
         },
         {
           "chain": "Mobil",
@@ -1662,229 +1669,243 @@
           "stationCount": 1
         },
         {
-          "chain": "Shell",
-          "regular": 2.99,
-          "station": "Shell",
-          "address": "925 N Belt Line Rd, Grand Prairie",
-          "stationCount": 1
-        },
-        {
           "chain": "Exxon",
           "regular": 3.01,
           "station": "Exxon",
           "address": "2535 N SH-360, Grand Prairie",
-          "stationCount": 1
-        },
-        {
-          "chain": "Quick Fuel",
-          "regular": 3.02,
-          "station": "Quick Fuel",
-          "address": "851 Post and Paddock St, Grand Prairie",
-          "stationCount": 1
-        }
-      ],
-      "cheapestOverall": {
-        "chain": "Chevron",
-        "station": "Chevron",
-        "price": 2.84,
-        "address": "525 W Main St, Grand Prairie"
-      },
-      "stationsSeen": 20,
-      "zipsFetched": 3
-    },
-    "amarillo-tx": {
-      "chains": [
-        {
-          "chain": "Valero",
-          "regular": 2.66,
-          "station": "Valero",
-          "address": "6001 IH-40 Frontage Rd, Amarillo",
-          "stationCount": 2
-        },
-        {
-          "chain": "Phillips 66",
-          "regular": 2.75,
-          "station": "Phillips 66",
-          "address": "5601 Amarillo Blvd W, Amarillo",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
         "chain": "Valero",
         "station": "Valero",
-        "price": 2.66,
-        "address": "6001 IH-40 Frontage Rd, Amarillo"
+        "price": 2.79,
+        "address": "1622  N SH-360, Grand Prairie"
       },
-      "stationsSeen": 3,
+      "stationsSeen": 19,
+      "zipsFetched": 3
+    },
+    "amarillo-tx": {
+      "chains": [
+        {
+          "chain": "QuikTrip",
+          "regular": 2.58,
+          "station": "QuikTrip",
+          "address": "7410 Bell St, Amarillo",
+          "stationCount": 1
+        },
+        {
+          "chain": "Walmart Neighborhood Market",
+          "regular": 2.58,
+          "station": "Walmart Neighborhood Market",
+          "address": "7255 Arden Rd, Amarillo",
+          "stationCount": 1
+        },
+        {
+          "chain": "Circle K",
+          "regular": 2.59,
+          "station": "Circle K",
+          "address": "8720 Canyon Dr, Amarillo",
+          "stationCount": 3
+        },
+        {
+          "chain": "Phillips 66",
+          "regular": 2.68,
+          "station": "Phillips 66",
+          "address": "6014 Hillside Rd, Amarillo",
+          "stationCount": 4
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.71,
+          "station": "Valero",
+          "address": "2601 Paramount Blvd, Amarillo",
+          "stationCount": 9
+        },
+        {
+          "chain": "Toot'n Totum",
+          "regular": 2.85,
+          "station": "Toot'n Totum",
+          "address": "4500 S Western St, Amarillo",
+          "stationCount": 1
+        },
+        {
+          "chain": "Toot’n Totem",
+          "regular": 2.89,
+          "station": "Toot’n Totem",
+          "address": "14900 FM 2590, Amarillo",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.89,
+          "station": "Murphy USA",
+          "address": "4800 South Coulter Road, Amarillo",
+          "stationCount": 2
+        }
+      ],
+      "cheapestOverall": {
+        "chain": "QuikTrip",
+        "station": "QuikTrip",
+        "price": 2.58,
+        "address": "7410 Bell St, Amarillo"
+      },
+      "stationsSeen": 22,
       "zipsFetched": 3
     },
     "brownsville-tx": {
       "chains": [
         {
           "chain": "Sam's Club",
-          "regular": 2.69,
+          "regular": 2.63,
           "station": "Sam's Club",
           "address": "3570 W Alton Gloor Blvd, Brownsville",
           "stationCount": 1
         },
         {
           "chain": "Murphy USA",
-          "regular": 2.74,
+          "regular": 2.67,
           "station": "Murphy USA",
-          "address": "6101 Paredes Line, Brownsville",
-          "stationCount": 3
+          "address": "3480 Boca Chica, Brownsville",
+          "stationCount": 4
         },
         {
-          "chain": "Love's",
-          "regular": 2.75,
-          "station": "Love's Travel Stop",
-          "address": "3400 Nafta Pkwy, Brownsville",
-          "stationCount": 1
+          "chain": "HEB Gas",
+          "regular": 2.67,
+          "station": "H-E-B",
+          "address": "2155 Paredes Line Rd, Brownsville",
+          "stationCount": 4
         },
         {
           "chain": "Sunoco",
           "regular": 2.75,
           "station": "Sunoco",
-          "address": "1998 E Alton Gloor Blvd, Brownsville",
-          "stationCount": 7
-        },
-        {
-          "chain": "HEB Gas",
-          "regular": 2.75,
-          "station": "H-E-B",
-          "address": "1628 Central Blvd, Brownsville",
-          "stationCount": 1
+          "address": "3500 FM-802, Brownsville",
+          "stationCount": 6
         },
         {
           "chain": "Valero",
-          "regular": 2.76,
+          "regular": 2.75,
           "station": "Valero",
-          "address": "4298 FM-511, Brownsville",
-          "stationCount": 3
-        },
-        {
-          "chain": "Circle K",
-          "regular": 2.79,
-          "station": "Circle K",
-          "address": "4585 E Ruben Torres Sr Blvd, Brownsville",
-          "stationCount": 3
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.79,
-          "station": "7-Eleven",
-          "address": "651 E Morrison Rd, Brownsville",
-          "stationCount": 1
+          "address": "1964 Central Blvd, Brownsville",
+          "stationCount": 7
         },
         {
           "chain": "Stripes",
-          "regular": 2.79,
+          "regular": 2.76,
           "station": "Stripes",
           "address": "1544 Palm Blvd, Brownsville",
-          "stationCount": 1
+          "stationCount": 2
         },
         {
-          "chain": "Shamrock",
-          "regular": 2.84,
-          "station": "Shamrock",
-          "address": "1124 International Blvd, Brownsville",
+          "chain": "Circle K",
+          "regular": 2.8,
+          "station": "Circle K",
+          "address": "1995 Military Rd, Brownsville",
           "stationCount": 1
         },
         {
           "chain": "Exxon",
-          "regular": 2.99,
+          "regular": 2.89,
           "station": "Exxon",
-          "address": "1725 International Blvd, Brownsville",
+          "address": "745 W Elizabeth St, Brownsville",
           "stationCount": 3
+        },
+        {
+          "chain": "76",
+          "regular": 3.04,
+          "station": "76",
+          "address": "7877 Boca Chica Blvd, Brownsville",
+          "stationCount": 1
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 3.19,
+          "station": "7-Eleven",
+          "address": "7900 Boca Chica Blvd, Brownsville",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
         "chain": "Sam's Club",
         "station": "Sam's Club",
-        "price": 2.69,
+        "price": 2.63,
         "address": "3570 W Alton Gloor Blvd, Brownsville"
       },
-      "stationsSeen": 25,
+      "stationsSeen": 30,
       "zipsFetched": 3
     },
     "killeen-tx": {
       "chains": [
         {
-          "chain": "SUPER QUICK FOOD MART",
-          "regular": 2.75,
-          "station": "SUPER QUICK FOOD MART",
-          "address": "3101 W Stan Schlueter Loop, Killeen",
-          "stationCount": 1
-        },
-        {
-          "chain": "HEB Gas",
-          "regular": 2.82,
-          "station": "H-E-B",
-          "address": "1101 W Stan Schlueter Loop, Killeen",
-          "stationCount": 1
+          "chain": "Casey's",
+          "regular": 2.62,
+          "station": "Casey's",
+          "address": "3309 South Fort Hood Street, Killeen",
+          "stationCount": 3
         },
         {
           "chain": "Walmart",
-          "regular": 2.85,
+          "regular": 2.64,
           "station": "Walmart",
-          "address": "3400 W Stan Schlueter Loop, Killeen",
+          "address": "1380 Lowes Blvd, Killeen",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.64,
+          "station": "Murphy USA",
+          "address": "560 W Stan Schlueter Loop, Kileen",
           "stationCount": 1
         },
         {
           "chain": "Valero",
-          "regular": 2.89,
+          "regular": 2.65,
           "station": "Valero",
-          "address": "3807 W Stan Schlueter Loop, Killeen",
-          "stationCount": 1
+          "address": "2201 Rosewood Dr, Baytown",
+          "stationCount": 2
         },
         {
           "chain": "Walmart Neighborhood Market",
-          "regular": 2.91,
+          "regular": 2.66,
           "station": "Walmart Neighborhood Market",
-          "address": "2900 Clear Creek Rd, Killeen",
+          "address": "3807 E Stan Schleuter Loop, Killeen",
           "stationCount": 1
         },
         {
-          "chain": "QuikTrip",
-          "regular": 2.93,
-          "station": "Quiktrip",
-          "address": "2207 S Clear Creek Rd Suite 304, Killeen",
+          "chain": "HEB Gas",
+          "regular": 2.69,
+          "station": "H-E-B",
+          "address": "2511 Trimmier Rd, Killeen",
           "stationCount": 1
         },
         {
-          "chain": "Casey's",
-          "regular": 2.99,
-          "station": "Casey's",
-          "address": "1007 North W.S. Young Drive, Killeen",
+          "chain": "CEFCO",
+          "regular": 2.78,
+          "station": "CEFCO",
+          "address": "4011 Stan Schlueter Loop, Killeen",
           "stationCount": 1
         },
         {
-          "chain": "Chevron",
-          "regular": 2.99,
-          "station": "Chevron",
-          "address": "2101  S WS Young Dr, Killeen",
+          "chain": "Shell",
+          "regular": 2.84,
+          "station": "Shell",
+          "address": "5201 W Trimmer Rd, Killeen",
           "stationCount": 1
         },
         {
-          "chain": "7-Eleven",
-          "regular": 2.99,
-          "station": "7-Eleven",
-          "address": "3600 S Clear Creek Rd, Killeen",
-          "stationCount": 2
-        },
-        {
-          "chain": "Exxon",
-          "regular": 2.99,
-          "station": "Exxon",
-          "address": "1400 Central Texas Expy, Killeen",
-          "stationCount": 2
+          "chain": "Mobil",
+          "regular": 2.92,
+          "station": "Mobil",
+          "address": "1219 S Fort Hood St, Killeen",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "SUPER QUICK FOOD MART",
-        "station": "SUPER QUICK FOOD MART",
-        "price": 2.75,
-        "address": "3101 W Stan Schlueter Loop, Killeen"
+        "chain": "Casey's",
+        "station": "Casey's",
+        "price": 2.62,
+        "address": "3309 South Fort Hood Street, Killeen"
       },
       "stationsSeen": 12,
       "zipsFetched": 3
@@ -1892,146 +1913,216 @@
     "denton-tx": {
       "chains": [
         {
-          "chain": "RaceTrac",
-          "regular": 2.79,
-          "station": "RaceTrac",
-          "address": "1703 S Loop 288, Denton",
-          "stationCount": 2
-        },
-        {
           "chain": "Murphy USA",
-          "regular": 2.89,
+          "regular": 2.74,
           "station": "Murphy USA",
           "address": "1517 S Loop 288, Denton",
           "stationCount": 1
         },
         {
-          "chain": "QuikTrip",
-          "regular": 2.96,
-          "station": "QuikTrip",
-          "address": "3300 E University Dr, Denton",
-          "stationCount": 1
+          "chain": "RaceTrac",
+          "regular": 2.75,
+          "station": "RaceTrac",
+          "address": "1703 S Loop 288, Denton",
+          "stationCount": 2
         },
         {
           "chain": "7-Eleven",
-          "regular": 2.96,
+          "regular": 2.79,
           "station": "7-Eleven",
           "address": "101 S SL-288, Denton",
+          "stationCount": 3
+        },
+        {
+          "chain": "QuikTrip",
+          "regular": 2.81,
+          "station": "QuikTrip",
+          "address": "321  Eagle  Dr, Denton",
+          "stationCount": 2
+        },
+        {
+          "chain": "Rapido",
+          "regular": 2.85,
+          "station": "Rapido",
+          "address": "525 Eagle Dr, Denton",
           "stationCount": 1
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.92,
+          "station": "Shell",
+          "address": "1223 McCormick St, Denton",
+          "stationCount": 2
         }
       ],
       "cheapestOverall": {
-        "chain": "RaceTrac",
-        "station": "RaceTrac",
-        "price": 2.79,
-        "address": "1703 S Loop 288, Denton"
+        "chain": "Murphy USA",
+        "station": "Murphy USA",
+        "price": 2.74,
+        "address": "1517 S Loop 288, Denton"
       },
-      "stationsSeen": 5,
+      "stationsSeen": 11,
       "zipsFetched": 3
     },
     "mesquite-tx": {
       "chains": [
         {
           "chain": "Murphy USA",
-          "regular": 2.92,
-          "station": "Murphy USA",
-          "address": "1101 U.S. 80 Frontage Road, Mesquite",
-          "stationCount": 2
-        },
-        {
-          "chain": "Shamrock",
-          "regular": 2.93,
-          "station": "Shamrock",
-          "address": "937 Barnes Bridge Rd, Mesquite",
-          "stationCount": 1
-        },
-        {
-          "chain": "Exxon",
-          "regular": 2.95,
-          "station": "Exxon",
-          "address": "105 US-80 E, Mesquite",
+          "regular": 2.69,
+          "station": "Murphy Express",
+          "address": "1712 W. Scyene Rd, Mesquite",
           "stationCount": 4
         },
         {
-          "chain": "Valero",
-          "regular": 2.96,
-          "station": "Valero",
-          "address": "1145 IH-30, Mesquite",
-          "stationCount": 2
-        },
-        {
-          "chain": "RaceWay",
-          "regular": 2.96,
-          "station": "RaceWay",
-          "address": "2400 N Galloway Ave, Mesquite",
-          "stationCount": 1
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.96,
-          "station": "QuikTrip",
-          "address": "4451 N Galloway Ave, Mesquite",
-          "stationCount": 1
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.99,
-          "station": "7-Eleven",
-          "address": "3640 Gus Thomasson Rd, Mesquite",
-          "stationCount": 3
-        },
-        {
-          "chain": "Shell",
-          "regular": 2.99,
-          "station": "Shell",
-          "address": "1431 Oates Dr, Mesquite",
-          "stationCount": 5
-        },
-        {
-          "chain": "Kroger",
-          "regular": 2.99,
-          "station": "Kroger",
-          "address": "3600 Gus Thomasson Rd, Mesquite",
-          "stationCount": 1
-        }
-      ],
-      "cheapestOverall": {
-        "chain": "Murphy USA",
-        "station": "Murphy USA",
-        "price": 2.92,
-        "address": "1101 U.S. 80 Frontage Road, Mesquite"
-      },
-      "stationsSeen": 20,
-      "zipsFetched": 2
-    },
-    "pasadena-tx": {
-      "chains": [
-        {
-          "chain": "Check Point",
+          "chain": "Swift",
           "regular": 2.69,
-          "station": "Check Point",
-          "address": "3490 Preston Ave, Pasadena",
-          "stationCount": 2
+          "station": "Swift",
+          "address": "2033 Military Pkwy Ste 106, Mesquite",
+          "stationCount": 1
         },
         {
-          "chain": "Valero",
-          "regular": 2.75,
-          "station": "Valero",
-          "address": "3510 Burke Rd, Pasadena",
+          "chain": "Walmart Neighborhood Market",
+          "regular": 2.69,
+          "station": "Walmart Neighborhood Market",
+          "address": "1951 Military Pkwy, Mesquite",
           "stationCount": 1
+        },
+        {
+          "chain": "KP Mart",
+          "regular": 2.76,
+          "station": "KP Mart",
+          "address": "1816 N Galloway Ave, Mesquite",
+          "stationCount": 1
+        },
+        {
+          "chain": "Chevron",
+          "regular": 2.77,
+          "station": "Chevron",
+          "address": "1320 Gross Rd, Mesquite",
+          "stationCount": 2
         },
         {
           "chain": "7-Eleven",
           "regular": 2.79,
           "station": "7-Eleven",
-          "address": "3933 Fairmont Pkwy, Pasadena",
+          "address": "3640 Gus Thomasson Rd, Mesquite",
+          "stationCount": 2
+        },
+        {
+          "chain": "Kroger",
+          "regular": 2.79,
+          "station": "Kroger",
+          "address": "3600 Gus Thomasson Rd, Mesquite",
+          "stationCount": 2
+        },
+        {
+          "chain": "QuikTrip",
+          "regular": 2.79,
+          "station": "QuikTrip",
+          "address": "4451 N Galloway Ave, Mesquite",
+          "stationCount": 3
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.79,
+          "station": "Valero",
+          "address": "3030 Military Pkwy, Mesquite",
+          "stationCount": 4
+        },
+        {
+          "chain": "Tom Thumb",
+          "regular": 2.79,
+          "station": "Tom Thumb",
+          "address": "1509 Pioneer Rd, Mesquite",
           "stationCount": 1
         },
         {
-          "chain": "Fuel Expo",
-          "regular": 2.82,
-          "station": "Fuel Expo",
-          "address": "3500 Fairmont Pkwy, Pasadena",
+          "chain": "Shamrock",
+          "regular": 2.83,
+          "station": "Shamrock",
+          "address": "937 Barnes Bridge Rd, Mesquite",
+          "stationCount": 1
+        },
+        {
+          "chain": "Texaco",
+          "regular": 2.85,
+          "station": "Texaco",
+          "address": "1433 S Belt Line Rd, Mesquite",
+          "stationCount": 1
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.87,
+          "station": "Exxon",
+          "address": "1041 N Town East Blvd, Mesquite",
+          "stationCount": 4
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.88,
+          "station": "Shell",
+          "address": "2333 Oates Dr, Mesquite",
+          "stationCount": 2
+        },
+        {
+          "chain": "DK",
+          "regular": 2.89,
+          "station": "DK",
+          "address": "501 N Galloway Ave, Mesquite",
+          "stationCount": 1
+        }
+      ],
+      "cheapestOverall": {
+        "chain": "Murphy USA",
+        "station": "Murphy Express",
+        "price": 2.69,
+        "address": "1712 W. Scyene Rd, Mesquite"
+      },
+      "stationsSeen": 30,
+      "zipsFetched": 2
+    },
+    "pasadena-tx": {
+      "chains": [
+        {
+          "chain": "Unbranded",
+          "regular": 2.64,
+          "station": "Unbranded",
+          "address": "2715 Strawberry Rd, Pasadena",
+          "stationCount": 1
+        },
+        {
+          "chain": "Check Point",
+          "regular": 2.69,
+          "station": "Check Point",
+          "address": "3490 Preston Ave, Pasadena",
+          "stationCount": 3
+        },
+        {
+          "chain": "Speed Fuel",
+          "regular": 2.69,
+          "station": "Speed Fuel",
+          "address": "2740 Pasadena Blvd, Pasadena",
+          "stationCount": 1
+        },
+        {
+          "chain": "Prime Mart",
+          "regular": 2.69,
+          "station": "Prime Mart",
+          "address": "1402 Southmore Ave, Pasadena",
+          "stationCount": 1
+        },
+        {
+          "chain": "76",
+          "regular": 2.69,
+          "station": "76",
+          "address": "1301 S Richey St, Pasadena",
+          "stationCount": 1
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.75,
+          "station": "7-Eleven",
+          "address": "3933 Fairmont Pkwy, Pasadena",
           "stationCount": 1
         },
         {
@@ -2039,13 +2130,13 @@
           "regular": 2.89,
           "station": "Shell",
           "address": "4363 S Shaver St, Pasadena",
-          "stationCount": 1
+          "stationCount": 2
         },
         {
-          "chain": "VOLCO",
+          "chain": "Murphy USA",
           "regular": 2.89,
-          "station": "VOLCO",
-          "address": "3501 Fairmont Pkwy, Pasadena",
+          "station": "Murphy Express",
+          "address": "510 Southmore Ave., Pasadena",
           "stationCount": 1
         },
         {
@@ -2057,141 +2148,176 @@
         }
       ],
       "cheapestOverall": {
-        "chain": "Check Point",
-        "station": "Check Point",
-        "price": 2.69,
-        "address": "3490 Preston Ave, Pasadena"
+        "chain": "Unbranded",
+        "station": "Unbranded",
+        "price": 2.64,
+        "address": "2715 Strawberry Rd, Pasadena"
       },
-      "stationsSeen": 8,
+      "stationsSeen": 12,
       "zipsFetched": 2
     },
     "waco-tx": {
       "chains": [
         {
-          "chain": "Murphy USA",
-          "regular": 2.79,
-          "station": "Murphy USA",
-          "address": "200 S. New Road, Waco",
-          "stationCount": 1
-        },
-        {
           "chain": "HEB Gas",
-          "regular": 2.83,
+          "regular": 2.63,
           "station": "H-E-B",
           "address": "1301 Wooded Acres Dr, Waco",
           "stationCount": 1
         },
         {
+          "chain": "Casey's",
+          "regular": 2.63,
+          "station": "Casey's",
+          "address": "101 West Moonlight Drive, Robinson",
+          "stationCount": 1
+        },
+        {
+          "chain": "Pilot/Flying J",
+          "regular": 2.65,
+          "station": "Pilot",
+          "address": "8055 IH-35, Robinson",
+          "stationCount": 1
+        },
+        {
           "chain": "Valero",
-          "regular": 2.85,
+          "regular": 2.69,
           "station": "Valero",
-          "address": "335 W SH-6, Waco",
-          "stationCount": 2
+          "address": "311 S US-77, Robinson",
+          "stationCount": 6
         },
         {
           "chain": "CEFCO",
-          "regular": 2.89,
+          "regular": 2.75,
           "station": "CEFCO",
-          "address": "736 N Valley Mills Dr, Waco",
+          "address": "2000 N Valley Mills Dr, Waco",
           "stationCount": 3
         },
         {
-          "chain": "Chevron",
+          "chain": "Texaco",
+          "regular": 2.89,
+          "station": "Texaco",
+          "address": "310 S Robinson Dr, Robinson",
+          "stationCount": 1
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 2.96,
+          "station": "7-Eleven",
+          "address": "4701 S 12th St Rd, Waco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
           "regular": 2.99,
-          "station": "Chevron",
-          "address": "903 N Valley Mills Dr, Waco",
+          "station": "Murphy USA",
+          "address": "200 S. New Road, Waco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Sunoco",
+          "regular": 2.99,
+          "station": "Sunoco",
+          "address": "4716 Lake Air Dr, Waco",
+          "stationCount": 2
+        },
+        {
+          "chain": "Pit Stop",
+          "regular": 2.99,
+          "station": "Pit Stop",
+          "address": "211 S Robinson Dr, Robinson",
+          "stationCount": 1
+        },
+        {
+          "chain": "Exxon",
+          "regular": 2.99,
+          "station": "Exxon",
+          "address": "1020 S 5th St, Waco",
+          "stationCount": 1
+        },
+        {
+          "chain": "Brookshire's",
+          "regular": 3.18,
+          "station": "Brookshire's",
+          "address": "100 Peplow Dr, Robinson",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Murphy USA",
-        "station": "Murphy USA",
-        "price": 2.79,
-        "address": "200 S. New Road, Waco"
+        "chain": "HEB Gas",
+        "station": "H-E-B",
+        "price": 2.63,
+        "address": "1301 Wooded Acres Dr, Waco"
       },
-      "stationsSeen": 8,
+      "stationsSeen": 20,
       "zipsFetched": 2
     },
     "midland-tx": {
       "chains": [
         {
-          "chain": "Murphy USA",
-          "regular": 2.99,
-          "station": "Murphy USA",
-          "address": "3601 West Wall St, Midland",
-          "stationCount": 2
-        },
-        {
-          "chain": "Shell",
-          "regular": 2.99,
-          "station": "Shell",
-          "address": "3614 W Wall St, Midland",
+          "chain": "Costco",
+          "regular": 2.69,
+          "station": "Costco",
+          "address": "1901 Kirkland Dr, Midland",
           "stationCount": 1
         },
         {
-          "chain": "Valero",
-          "regular": 2.99,
-          "station": "Valero",
-          "address": "610 Andrews Hwy, Midland",
+          "chain": "Alon",
+          "regular": 2.86,
+          "station": "Alon",
+          "address": "4324 Andrews Hwy, Midland",
+          "stationCount": 3
+        },
+        {
+          "chain": "Chevron",
+          "regular": 2.87,
+          "station": "Chevron",
+          "address": "5400A Briarwood Ave , Midland",
+          "stationCount": 3
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.87,
+          "station": "Murphy USA",
+          "address": "6421 Tx-158, Midland",
+          "stationCount": 2
+        },
+        {
+          "chain": "HEB Gas",
+          "regular": 2.89,
+          "station": "H-E-B",
+          "address": "3325 W Wadley Ave, Midland",
           "stationCount": 1
         },
         {
           "chain": "Texaco",
-          "regular": 3.05,
+          "regular": 2.99,
           "station": "Texaco",
-          "address": "2315 E Front St, Midland",
-          "stationCount": 1
-        },
-        {
-          "chain": "Kent Kwik",
-          "regular": 3.09,
-          "station": "Kent Kwik",
-          "address": "1000 Andrews Hwy, Midland",
-          "stationCount": 1
-        },
-        {
-          "chain": "Chevron",
-          "regular": 3.13,
-          "station": "Chevron",
-          "address": "3006 Garden City Hwy, Midland",
+          "address": "5311 W Wadley Ave, Midland",
           "stationCount": 2
         },
         {
-          "chain": "Alon",
-          "regular": 3.14,
-          "station": "Alon",
-          "address": "2111 W Wall St, Midland",
+          "chain": "Sunoco",
+          "regular": 3.01,
+          "station": "Sunoco",
+          "address": "11200 W SH-191, Midland",
           "stationCount": 1
         },
         {
-          "chain": "Break Time",
-          "regular": 3.15,
-          "station": "Break Time",
-          "address": "808 S Big Spring St, Midland",
-          "stationCount": 1
-        },
-        {
-          "chain": "Shoppers Stop",
+          "chain": "Tarzan & Jane Travel Center",
           "regular": 3.19,
-          "station": "Shoppers Stop",
-          "address": "908 W Indiana Ave, Midland",
-          "stationCount": 1
-        },
-        {
-          "chain": "Al's Grocery",
-          "regular": 3.29,
-          "station": "Al's Grocery",
-          "address": "1203 N Lamesa Rd, Midland",
+          "station": "Tarzan & Jane Travel Center",
+          "address": "8404 W County Rd 60, Midland",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Murphy USA",
-        "station": "Murphy USA",
-        "price": 2.99,
-        "address": "3601 West Wall St, Midland"
+        "chain": "Costco",
+        "station": "Costco",
+        "price": 2.69,
+        "address": "1901 Kirkland Dr, Midland"
       },
-      "stationsSeen": 12,
+      "stationsSeen": 14,
       "zipsFetched": 2
     },
     "lewisville-tx": {
@@ -2355,107 +2481,107 @@
       "chains": [
         {
           "chain": "Walmart",
-          "regular": 2.75,
+          "regular": 2.63,
           "station": "Walmart",
           "address": "140 Louis Henna Blvd, Round Rock",
           "stationCount": 1
         },
         {
-          "chain": "Murphy USA",
-          "regular": 2.78,
-          "station": "Murphy USA",
-          "address": "2211 E. Palm Valley Blvd., Round Rock",
-          "stationCount": 1
-        },
-        {
-          "chain": "Valero",
-          "regular": 2.79,
-          "station": "Valero",
-          "address": "209 W Palm Valley Blvd, Round Rock",
-          "stationCount": 1
-        },
-        {
-          "chain": "Chevron",
-          "regular": 2.79,
-          "station": "Chevron",
-          "address": "409 W Palm Valley Blvd, Round Rock",
-          "stationCount": 1
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.79,
-          "station": "7-Eleven",
-          "address": "1713 N Mays St, Round Rock",
-          "stationCount": 2
-        },
-        {
           "chain": "Circle K",
-          "regular": 2.82,
+          "regular": 2.69,
           "station": "Circle K",
           "address": "2881 Red Bud Ln, Round Rock",
           "stationCount": 2
         },
         {
           "chain": "HEB Gas",
-          "regular": 2.82,
+          "regular": 2.69,
           "station": "H-E-B",
-          "address": "603 Louis Henna Blvd, Round Rock",
+          "address": "1700 E Palm Valley Blvd, Round Rock",
           "stationCount": 2
-        },
-        {
-          "chain": "QuikTrip",
-          "regular": 2.82,
-          "station": "QuikTrip",
-          "address": "2231 S Mays St, Round Rock",
-          "stationCount": 2
-        },
-        {
-          "chain": "Shell",
-          "regular": 2.84,
-          "station": "Shell",
-          "address": "705 E Palm Valley Blvd, Round Rock",
-          "stationCount": 3
-        },
-        {
-          "chain": "Mobil",
-          "regular": 2.84,
-          "station": "Mobil",
-          "address": "553 Louis Henna Blvd, Round Rock",
-          "stationCount": 1
-        },
-        {
-          "chain": "Sunoco",
-          "regular": 2.85,
-          "station": "Sunoco",
-          "address": "1717 S Mays St, Round Rock",
-          "stationCount": 1
         },
         {
           "chain": "Randalls",
-          "regular": 2.85,
+          "regular": 2.73,
           "station": "Randalls",
           "address": "2051 Gattis School Rd, Round Rock",
           "stationCount": 1
         },
         {
           "chain": "Exxon",
-          "regular": 2.89,
+          "regular": 2.73,
           "station": "Exxon",
-          "address": "1300 E Palm Valley Blvd, Round Rock",
+          "address": "3701 Gattis School Rd, Round Rock",
           "stationCount": 1
         },
         {
+          "chain": "Sunoco",
+          "regular": 2.73,
+          "station": "Sunoco",
+          "address": "1717 S Mays St, Round Rock",
+          "stationCount": 1
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.77,
+          "station": "Shell",
+          "address": "800 Louis Henna Blvd, Round Rock",
+          "stationCount": 2
+        },
+        {
           "chain": "Diamond Shamrock",
-          "regular": 2.89,
+          "regular": 2.79,
           "station": "Diamond Shamrock",
           "address": "1801 S Mays St, Round Rock",
+          "stationCount": 1
+        },
+        {
+          "chain": "Mobil",
+          "regular": 2.82,
+          "station": "Mobil",
+          "address": "553 Louis Henna Blvd, Round Rock",
+          "stationCount": 2
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.84,
+          "station": "Valero",
+          "address": "4510 Gattis School Rd, Round Rock",
+          "stationCount": 1
+        },
+        {
+          "chain": "QuikTrip",
+          "regular": 2.99,
+          "station": "QuikTrip",
+          "address": "901 Louis Henna Blvd, Round Rock",
+          "stationCount": 2
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.99,
+          "station": "Murphy USA",
+          "address": "2211 E. Palm Valley Blvd., Round Rock",
+          "stationCount": 1
+        },
+        {
+          "chain": "Chevron",
+          "regular": 3.09,
+          "station": "Chevron",
+          "address": "1110 Gattis School Rd, Round Rock",
+          "stationCount": 2
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 3.19,
+          "station": "7-Eleven",
+          "address": "2680 Gattis School Rd, Round Rock",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
         "chain": "Walmart",
         "station": "Walmart",
-        "price": 2.75,
+        "price": 2.63,
         "address": "140 Louis Henna Blvd, Round Rock"
       },
       "stationsSeen": 20,
@@ -2752,53 +2878,11 @@
     "richardson-tx": {
       "chains": [
         {
-          "chain": "Conoco",
-          "regular": 2.79,
-          "station": "Conoco",
-          "address": "1310 W Spring Valley Rd, Richardson",
-          "stationCount": 1
-        },
-        {
-          "chain": "RaceTrac",
-          "regular": 2.89,
-          "station": "RaceTrac",
-          "address": "720 E Arapaho Rd, Richardson",
-          "stationCount": 1
-        },
-        {
-          "chain": "Chevron",
-          "regular": 2.89,
-          "station": "Chevron",
-          "address": "2198 E Arapaho Rd, Richardson",
-          "stationCount": 2
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.95,
-          "station": "7-Eleven",
-          "address": "1360 S  Plano  Rd, Richardson",
-          "stationCount": 3
-        },
-        {
           "chain": "QuikTrip",
-          "regular": 2.96,
+          "regular": 2.89,
           "station": "QuikTrip",
           "address": "522 W Belt Line Rd, Richardson",
           "stationCount": 1
-        },
-        {
-          "chain": "Kroger",
-          "regular": 2.96,
-          "station": "Kroger",
-          "address": "536 Centennial Blvd, Richardson",
-          "stationCount": 1
-        },
-        {
-          "chain": "Shell",
-          "regular": 2.97,
-          "station": "Shell",
-          "address": "100 S Greenville Ave, Richardson",
-          "stationCount": 5
         },
         {
           "chain": "Texaco",
@@ -2808,34 +2892,34 @@
           "stationCount": 1
         },
         {
-          "chain": "Exxon",
+          "chain": "Shell",
           "regular": 2.99,
-          "station": "Exxon",
-          "address": "710 W Spring Valley Rd, Richardson",
+          "station": "Shell",
+          "address": "699 W Renner Rd, Richardson",
           "stationCount": 2
         },
         {
-          "chain": "Mobil",
+          "chain": "Chevron",
           "regular": 2.99,
-          "station": "Mobil",
-          "address": "1436 W Spring Valley Rd   , Richardson",
+          "station": "Chevron",
+          "address": "701 W Spring Valley Rd, Richardson",
           "stationCount": 1
         },
         {
-          "chain": "Valero",
+          "chain": "Exxon",
           "regular": 2.99,
-          "station": "Valero",
-          "address": "102 E Arapaho Rd, Richardson",
-          "stationCount": 2
+          "station": "Exxon",
+          "address": "555 W Arapaho Rd, Richardson",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Conoco",
-        "station": "Conoco",
-        "price": 2.79,
-        "address": "1310 W Spring Valley Rd, Richardson"
+        "chain": "QuikTrip",
+        "station": "QuikTrip",
+        "price": 2.89,
+        "address": "522 W Belt Line Rd, Richardson"
       },
-      "stationsSeen": 20,
+      "stationsSeen": 6,
       "zipsFetched": 2
     },
     "league-city-tx": {
@@ -3701,73 +3785,52 @@
     "cedar-park-tx": {
       "chains": [
         {
-          "chain": "Murphy USA",
-          "regular": 2.69,
-          "station": "Murphy USA",
-          "address": "201 Walton Way Building B, Cedar Park",
-          "stationCount": 3
-        },
-        {
           "chain": "Costco",
-          "regular": 2.69,
+          "regular": 2.59,
           "station": "Costco",
           "address": "4601 183A Toll Rd, Cedar Park",
           "stationCount": 1
         },
         {
-          "chain": "7-Eleven",
-          "regular": 2.71,
-          "station": "7-Eleven",
-          "address": "900 W Whitestone Blvd, Cedar Park",
-          "stationCount": 3
-        },
-        {
-          "chain": "Valero",
-          "regular": 2.71,
-          "station": "Valero",
-          "address": "901 W Whitestone Blvd, Cedar Park",
-          "stationCount": 3
-        },
-        {
           "chain": "QuikTrip",
-          "regular": 2.71,
+          "regular": 2.69,
           "station": "QuikTrip",
-          "address": "2821 W Whitestone Blvd, Cedar Park",
-          "stationCount": 3
+          "address": "901 S Bell Blvd, Cedar Park",
+          "stationCount": 2
         },
         {
-          "chain": "HEB Gas",
-          "regular": 2.76,
-          "station": "H-E-B",
-          "address": "170 E Whitestone Blvd , Cedar Park",
+          "chain": "Randalls",
+          "regular": 2.69,
+          "station": "Randalls",
+          "address": "1400 Cypress Creek Rd, Cedar Park",
           "stationCount": 1
         },
         {
           "chain": "Exxon",
-          "regular": 2.81,
+          "regular": 2.69,
           "station": "Exxon",
-          "address": "1900 Bagdad Rd, Cedar Park",
+          "address": "1000 Bell Blvd, Cedar Park",
           "stationCount": 2
         },
         {
+          "chain": "7-Eleven",
+          "regular": 2.73,
+          "station": "7-Eleven",
+          "address": "1220 E New Hope Dr, Cedar Park",
+          "stationCount": 1
+        },
+        {
           "chain": "Gulf",
-          "regular": 2.84,
+          "regular": 2.79,
           "station": "Gulf",
           "address": "500 S Bell Avenue, Cedar Park",
           "stationCount": 1
         },
         {
-          "chain": "Circle K",
-          "regular": 2.84,
-          "station": "Circle K",
-          "address": "900 S Bell Blvd, Cedar Park",
-          "stationCount": 1
-        },
-        {
-          "chain": "Randalls",
+          "chain": "Chevron",
           "regular": 2.85,
-          "station": "Randalls",
-          "address": "1400 Cypress Creek Rd, Cedar Park",
+          "station": "Chevron",
+          "address": "602 S Bell Blvd, Cedar Park",
           "stationCount": 1
         },
         {
@@ -3775,117 +3838,138 @@
           "regular": 2.89,
           "station": "Texaco",
           "address": "2004 N Lakeline Blvd, Cedar Park",
+          "stationCount": 2
+        },
+        {
+          "chain": "Valero",
+          "regular": 2.89,
+          "station": "Valero",
+          "address": "700 N Vista Ridge Blvd, Cedar Park",
+          "stationCount": 3
+        },
+        {
+          "chain": "Sunoco",
+          "regular": 2.99,
+          "station": "Sunoco",
+          "address": "2509 S Bell Blvd, Cedar Park",
+          "stationCount": 1
+        },
+        {
+          "chain": "Murphy USA",
+          "regular": 2.99,
+          "station": "Murphy USA",
+          "address": "201 Walton Way Building B, Cedar Park",
+          "stationCount": 3
+        },
+        {
+          "chain": "HEB Gas",
+          "regular": 2.99,
+          "station": "H-E-B",
+          "address": "2800 E Whitestone Blvd, Cedar Park",
           "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Murphy USA",
-        "station": "Murphy USA",
-        "price": 2.69,
-        "address": "201 Walton Way Building B, Cedar Park"
+        "chain": "Costco",
+        "station": "Costco",
+        "price": 2.59,
+        "address": "4601 183A Toll Rd, Cedar Park"
       },
-      "stationsSeen": 20,
+      "stationsSeen": 19,
       "zipsFetched": 2
     },
     "georgetown-tx": {
       "chains": [
         {
-          "chain": "Shell",
-          "regular": 2.79,
-          "station": "Shell",
-          "address": "1015 Leander Rd, Georgetown",
-          "stationCount": 3
-        },
-        {
           "chain": "JF",
-          "regular": 2.79,
+          "regular": 2.71,
           "station": "JF",
           "address": "101 Luther Dr, Georgetown",
           "stationCount": 1
         },
         {
+          "chain": "QuikTrip",
+          "regular": 2.73,
+          "station": "QuikTrip",
+          "address": "7601 W SH-29, Georgetown",
+          "stationCount": 3
+        },
+        {
+          "chain": "Shell",
+          "regular": 2.75,
+          "station": "Shell",
+          "address": "1015 Leander Rd, Georgetown",
+          "stationCount": 4
+        },
+        {
           "chain": "Speedy Stop",
-          "regular": 2.79,
+          "regular": 2.75,
           "station": "Speedy Stop",
           "address": "1007 Leander Rd, Georgetown",
           "stationCount": 1
         },
         {
           "chain": "Costco",
-          "regular": 2.79,
+          "regular": 2.75,
           "station": "Costco",
           "address": "2201B N IH 35, Georgetown",
           "stationCount": 1
         },
         {
-          "chain": "Murphy USA",
-          "regular": 2.82,
-          "station": "Murphy USA",
-          "address": "622 South I-H 35, Georgetown",
-          "stationCount": 1
-        },
-        {
-          "chain": "HEB Gas",
-          "regular": 2.82,
-          "station": "H-E-B",
-          "address": "19344 Ronald Reagan Blvd, Georgetown",
-          "stationCount": 1
-        },
-        {
           "chain": "Exxon",
-          "regular": 2.84,
+          "regular": 2.79,
           "station": "Exxon",
           "address": "7500 SH-29 W, Georgetown",
           "stationCount": 3
         },
         {
-          "chain": "QuikTrip",
-          "regular": 2.84,
-          "station": "QuikTrip",
-          "address": "7601 W SH-29, Georgetown",
-          "stationCount": 3
-        },
-        {
-          "chain": "TXB",
-          "regular": 2.84,
-          "station": "TXB",
-          "address": "1402 Williams Dr, Georgetown",
-          "stationCount": 1
-        },
-        {
-          "chain": "7-Eleven",
-          "regular": 2.84,
-          "station": "7-Eleven",
-          "address": "1315 W University Ave, Georgetown",
-          "stationCount": 1
-        },
-        {
           "chain": "Circle K",
-          "regular": 2.84,
+          "regular": 2.79,
           "station": "Circle K",
           "address": "3817 Williams Dr, Georgetown",
           "stationCount": 1
         },
         {
           "chain": "Chevron",
-          "regular": 2.89,
+          "regular": 2.82,
           "station": "Chevron",
           "address": "2403 Williams Dr, Georgetown",
           "stationCount": 1
         },
         {
+          "chain": "Murphy USA",
+          "regular": 2.99,
+          "station": "Murphy USA",
+          "address": "622 South I-H 35, Georgetown",
+          "stationCount": 1
+        },
+        {
           "chain": "Valero",
-          "regular": 2.94,
+          "regular": 2.99,
           "station": "Valero",
-          "address": "30713 Chi Chi Dr, Georgetown",
+          "address": "4850 SH-29, Georgetown",
+          "stationCount": 1
+        },
+        {
+          "chain": "HEB Gas",
+          "regular": 2.99,
+          "station": "H-E-B",
+          "address": "19344 Ronald Reagan Blvd, Georgetown",
           "stationCount": 2
+        },
+        {
+          "chain": "7-Eleven",
+          "regular": 3.19,
+          "station": "7-Eleven",
+          "address": "1315 W University Ave, Georgetown",
+          "stationCount": 1
         }
       ],
       "cheapestOverall": {
-        "chain": "Shell",
-        "station": "Shell",
-        "price": 2.79,
-        "address": "1015 Leander Rd, Georgetown"
+        "chain": "JF",
+        "station": "JF",
+        "price": 2.71,
+        "address": "101 Luther Dr, Georgetown"
       },
       "stationsSeen": 20,
       "zipsFetched": 2
@@ -4420,5 +4504,5 @@
       "zipsFetched": 2
     }
   },
-  "apifyUpdated": "2026-12-19T15:29:56.405Z"
+  "apifyUpdated": "2026-12-22T17:25:43.769Z"
 }
