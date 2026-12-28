@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T17:02:29.839Z",
+  "updated": "2026-12-28T20:35:29.232Z",
   "stateAverage": {
-    "regular": 2.9034,
-    "midgrade": 3.3593,
-    "premium": 3.7799,
-    "diesel": 4.3399
+    "regular": 2.8766,
+    "midgrade": 3.3335,
+    "premium": 3.6806,
+    "diesel": 4.3111
   },
   "source": {
     "aaa": "gasprices.aaa.com (TX state avg, today)",
@@ -17,74 +17,74 @@
     {
       "chain": "Murphy USA",
       "priceMode": "estimated",
-      "regular": 2.783,
-      "midgrade": 3.239,
-      "premium": 3.66,
-      "diesel": 4.24
+      "regular": 2.757,
+      "midgrade": 3.214,
+      "premium": 3.561,
+      "diesel": 4.211
     },
     {
       "chain": "Buc-ee's",
       "priceMode": "estimated",
-      "regular": 2.823,
-      "midgrade": 3.279,
-      "premium": 3.7,
-      "diesel": 4.27
+      "regular": 2.797,
+      "midgrade": 3.254,
+      "premium": 3.601,
+      "diesel": 4.241
     },
     {
       "chain": "HEB Gas",
       "priceMode": "estimated",
-      "regular": 2.853,
-      "midgrade": 3.309,
-      "premium": 3.73,
-      "diesel": 4.3
+      "regular": 2.827,
+      "midgrade": 3.284,
+      "premium": 3.631,
+      "diesel": 4.271
     },
     {
       "chain": "Valero",
       "priceMode": "estimated",
-      "regular": 2.883,
-      "midgrade": 3.339,
-      "premium": 3.76,
-      "diesel": 4.32
+      "regular": 2.857,
+      "midgrade": 3.314,
+      "premium": 3.661,
+      "diesel": 4.291
     },
     {
       "chain": "Exxon",
       "priceMode": "estimated",
-      "regular": 2.953,
-      "midgrade": 3.409,
-      "premium": 3.83,
-      "diesel": 4.38
+      "regular": 2.927,
+      "midgrade": 3.383,
+      "premium": 3.731,
+      "diesel": 4.351
     },
     {
       "chain": "Conoco",
       "priceMode": "estimated",
-      "regular": 2.963,
-      "midgrade": 3.419,
-      "premium": 3.84,
-      "diesel": 4.38
+      "regular": 2.937,
+      "midgrade": 3.394,
+      "premium": 3.741,
+      "diesel": 4.351
     },
     {
       "chain": "Shell",
       "priceMode": "estimated",
-      "regular": 2.973,
-      "midgrade": 3.429,
-      "premium": 3.85,
-      "diesel": 4.39
+      "regular": 2.947,
+      "midgrade": 3.403,
+      "premium": 3.751,
+      "diesel": 4.361
     },
     {
       "chain": "Phillips 66",
       "priceMode": "estimated",
-      "regular": 2.983,
-      "midgrade": 3.439,
-      "premium": 3.86,
-      "diesel": 4.4
+      "regular": 2.957,
+      "midgrade": 3.414,
+      "premium": 3.761,
+      "diesel": 4.371
     },
     {
       "chain": "Chevron",
       "priceMode": "estimated",
-      "regular": 3.003,
-      "midgrade": 3.459,
-      "premium": 3.88,
-      "diesel": 4.41
+      "regular": 2.977,
+      "midgrade": 3.434,
+      "premium": 3.781,
+      "diesel": 4.381
     }
   ],
   "cities": {
@@ -4504,5 +4504,5 @@
       "zipsFetched": 2
     }
   },
-  "apifyUpdated": "2026-12-25T17:02:29.424Z"
+  "apifyUpdated": "2026-12-28T20:35:28.856Z"
 }
